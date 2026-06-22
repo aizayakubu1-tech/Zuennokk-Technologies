@@ -1,0 +1,901 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Zuennokk Technologies Ltd — Building Africa's Digital Infrastructure</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <style>
+        :root {
+            --primary: #1E5128;
+            --primary-light: #2d7a3e;
+            --primary-dark: #153d1e;
+            --secondary: #F7B731;
+            --secondary-light: #f9c95a;
+            --accent: #E84545;
+            --accent-light: #ed6b6b;
+            --dark: #0a0a0a;
+            --dark-2: #111111;
+            --dark-3: #1a1a1a;
+            --gray: #6b7280;
+            --gray-light: #9ca3af;
+            --light: #f8fafc;
+            --white: #ffffff;
+            --gradient-primary: linear-gradient(135deg, #1E5128 0%, #2d7a3e 100%);
+            --gradient-hero: linear-gradient(135deg, #0a0a0a 0%, #1a1a1a 50%, #1E5128 100%);
+        }
+
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        html { scroll-behavior: smooth; }
+        body {
+            font-family: 'Inter', sans-serif;
+            background: var(--dark);
+            color: var(--white);
+            overflow-x: hidden;
+            line-height: 1.6;
+        }
+
+        /* NAVIGATION */
+        .navbar {
+            position: fixed; top: 0; left: 0; right: 0; z-index: 1000;
+            padding: 1rem 2rem; transition: all 0.4s ease;
+            background: transparent;
+        }
+        .navbar.scrolled {
+            background: rgba(10, 10, 10, 0.95);
+            backdrop-filter: blur(20px);
+            border-bottom: 1px solid rgba(255,255,255,0.05);
+            padding: 0.75rem 2rem;
+        }
+        .nav-container {
+            max-width: 1400px; margin: 0 auto;
+            display: flex; justify-content: space-between; align-items: center;
+        }
+        .logo { display: flex; align-items: center; gap: 0.75rem; text-decoration: none; }
+        .logo-icon {
+            width: 42px; height: 42px; background: var(--gradient-primary);
+            border-radius: 12px; display: flex; align-items: center; justify-content: center;
+            font-size: 1.2rem; font-weight: 800; color: var(--white);
+            box-shadow: 0 4px 15px rgba(30, 81, 40, 0.4);
+        }
+        .logo-text { font-family: 'Space Grotesk', sans-serif; font-weight: 700; font-size: 1.3rem; color: var(--white); letter-spacing: -0.5px; }
+        .logo-text span { color: var(--secondary); }
+        .nav-links { display: flex; gap: 2.5rem; align-items: center; }
+        .nav-links a {
+            color: var(--gray-light); text-decoration: none; font-size: 0.9rem; font-weight: 500;
+            transition: color 0.3s ease; position: relative;
+        }
+        .nav-links a:hover { color: var(--white); }
+        .nav-links a::after {
+            content: ''; position: absolute; bottom: -6px; left: 0; width: 0; height: 2px;
+            background: var(--secondary); transition: width 0.3s ease;
+        }
+        .nav-links a:hover::after { width: 100%; }
+        .nav-cta {
+            background: var(--gradient-primary); color: var(--white) !important;
+            padding: 0.6rem 1.5rem; border-radius: 8px; font-weight: 600;
+            transition: all 0.3s ease !important;
+            box-shadow: 0 4px 15px rgba(30, 81, 40, 0.3);
+        }
+        .nav-cta:hover { transform: translateY(-2px); box-shadow: 0 6px 20px rgba(30, 81, 40, 0.4); }
+        .nav-cta::after { display: none !important; }
+        .mobile-menu-btn { display: none; background: none; border: none; color: var(--white); font-size: 1.5rem; cursor: pointer; }
+
+        /* HERO */
+        .hero {
+            min-height: 100vh; display: flex; align-items: center;
+            position: relative; overflow: hidden;
+            background: var(--gradient-hero); padding: 8rem 2rem 4rem;
+        }
+        .hero-bg-pattern {
+            position: absolute; inset: 0; opacity: 0.03; pointer-events: none;
+            background-image:
+                radial-gradient(circle at 20% 50%, var(--primary-light) 0%, transparent 50%),
+                radial-gradient(circle at 80% 20%, var(--secondary) 0%, transparent 40%),
+                radial-gradient(circle at 60% 80%, var(--accent) 0%, transparent 30%);
+        }
+        .hero-grid-lines {
+            position: absolute; inset: 0; pointer-events: none;
+            background-image:
+                linear-gradient(rgba(255,255,255,0.02) 1px, transparent 1px),
+                linear-gradient(90deg, rgba(255,255,255,0.02) 1px, transparent 1px);
+            background-size: 60px 60px;
+        }
+        .hero-container {
+            max-width: 1400px; margin: 0 auto;
+            display: grid; grid-template-columns: 1fr 1fr; gap: 4rem;
+            align-items: center; position: relative; z-index: 2;
+        }
+        .hero-badge {
+            display: inline-flex; align-items: center; gap: 0.5rem;
+            background: rgba(247, 183, 49, 0.1); border: 1px solid rgba(247, 183, 49, 0.2);
+            padding: 0.5rem 1rem; border-radius: 50px; font-size: 0.8rem; font-weight: 600;
+            color: var(--secondary); margin-bottom: 1.5rem; animation: fadeInUp 0.8s ease;
+        }
+        .hero h1 {
+            font-family: 'Space Grotesk', sans-serif; font-size: clamp(2.5rem, 5vw, 4.5rem);
+            font-weight: 700; line-height: 1.1; margin-bottom: 1.5rem;
+            animation: fadeInUp 0.8s ease 0.1s both;
+        }
+        .hero h1 .highlight {
+            background: linear-gradient(135deg, var(--secondary), var(--secondary-light));
+            -webkit-background-clip: text; -webkit-text-fill-color: transparent; background-clip: text;
+        }
+        .hero-subtitle {
+            font-size: 1.1rem; color: var(--gray-light); max-width: 500px;
+            margin-bottom: 2rem; animation: fadeInUp 0.8s ease 0.2s both;
+        }
+        .hero-cta-group {
+            display: flex; gap: 1rem; margin-bottom: 3rem;
+            animation: fadeInUp 0.8s ease 0.3s both;
+        }
+        .btn {
+            display: inline-flex; align-items: center; gap: 0.5rem;
+            padding: 1rem 2rem; border-radius: 12px; font-weight: 600;
+            font-size: 0.95rem; text-decoration: none; transition: all 0.3s ease;
+            cursor: pointer; border: none;
+        }
+        .btn-primary {
+            background: var(--gradient-primary); color: var(--white);
+            box-shadow: 0 4px 20px rgba(30, 81, 40, 0.4);
+        }
+        .btn-primary:hover { transform: translateY(-3px); box-shadow: 0 8px 30px rgba(30, 81, 40, 0.5); }
+        .btn-secondary {
+            background: rgba(255,255,255,0.05); color: var(--white);
+            border: 1px solid rgba(255,255,255,0.1); backdrop-filter: blur(10px);
+        }
+        .btn-secondary:hover { background: rgba(255,255,255,0.1); border-color: rgba(255,255,255,0.2); transform: translateY(-3px); }
+        .hero-stats {
+            display: flex; gap: 2.5rem; animation: fadeInUp 0.8s ease 0.4s both;
+        }
+        .stat-item { text-align: left; }
+        .stat-number {
+            font-family: 'Space Grotesk', sans-serif; font-size: 2rem; font-weight: 700; color: var(--secondary); display: block;
+        }
+        .stat-label { font-size: 0.8rem; color: var(--gray); margin-top: 0.25rem; }
+
+        /* Hero Visual */
+        .hero-visual { position: relative; animation: fadeInUp 0.8s ease 0.5s both; }
+        .phone-mockup {
+            width: 280px; height: 560px; background: var(--dark-3);
+            border-radius: 40px; border: 3px solid rgba(255,255,255,0.1);
+            position: relative; overflow: hidden;
+            box-shadow: 0 25px 50px -12px rgba(0,0,0,0.5), 0 0 0 1px rgba(255,255,255,0.05);
+            margin: 0 auto;
+        }
+        .phone-notch { position: absolute; top: 0; left: 50%; transform: translateX(-50%); width: 120px; height: 28px; background: var(--dark-2); border-radius: 0 0 20px 20px; z-index: 10; }
+        .phone-screen { padding: 45px 16px 16px; height: 100%; display: flex; flex-direction: column; gap: 12px; }
+        .app-header { display: flex; justify-content: space-between; align-items: center; margin-bottom: 8px; }
+        .app-logo-small { font-family: 'Space Grotesk', sans-serif; font-weight: 700; font-size: 0.85rem; color: var(--primary-light); }
+        .app-logo-small span { color: var(--secondary); }
+        .notification-dot { width: 8px; height: 8px; background: var(--accent); border-radius: 50%; }
+        .job-card {
+            background: rgba(255,255,255,0.03); border: 1px solid rgba(255,255,255,0.05);
+            border-radius: 16px; padding: 14px; transition: all 0.3s ease;
+        }
+        .job-card:hover { background: rgba(255,255,255,0.05); transform: translateX(5px); }
+        .job-card-header { display: flex; justify-content: space-between; align-items: start; margin-bottom: 8px; }
+        .job-title { font-size: 0.85rem; font-weight: 600; color: var(--white); }
+        .job-rate { font-size: 0.75rem; color: var(--secondary); font-weight: 600; }
+        .job-meta { display: flex; gap: 8px; font-size: 0.7rem; color: var(--gray); }
+        .job-meta span { display: flex; align-items: center; gap: 3px; }
+        .verified-badge {
+            display: inline-flex; align-items: center; gap: 3px;
+            background: rgba(30, 81, 40, 0.3); color: #4ade80; font-size: 0.65rem;
+            padding: 2px 8px; border-radius: 20px; margin-top: 8px;
+        }
+        .floating-card {
+            position: absolute; background: var(--dark-3); border: 1px solid rgba(255,255,255,0.08);
+            border-radius: 16px; padding: 1rem;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.3); animation: float 6s ease-in-out infinite;
+        }
+        .floating-card-1 { top: 10%; right: -30px; width: 180px; animation-delay: 0s; }
+        .floating-card-2 { bottom: 15%; left: -40px; width: 200px; animation-delay: 2s; }
+        .escrow-indicator { display: flex; align-items: center; gap: 8px; font-size: 0.75rem; }
+        .escrow-indicator i { color: var(--secondary); }
+        .escrow-amount { font-weight: 700; color: var(--secondary); }
+
+        /* PILLARS */
+        .pillars { padding: 6rem 2rem; background: var(--dark-2); position: relative; }
+        .section-header { text-align: center; max-width: 700px; margin: 0 auto 4rem; }
+        .section-tag {
+            display: inline-block; background: rgba(247, 183, 49, 0.1); color: var(--secondary);
+            padding: 0.4rem 1rem; border-radius: 50px; font-size: 0.8rem; font-weight: 600; margin-bottom: 1rem;
+        }
+        .section-title { font-family: 'Space Grotesk', sans-serif; font-size: clamp(2rem, 4vw, 3rem); font-weight: 700; margin-bottom: 1rem; line-height: 1.2; }
+        .section-desc { color: var(--gray-light); font-size: 1.05rem; }
+        .pillars-grid { max-width: 1200px; margin: 0 auto; display: grid; grid-template-columns: repeat(4, 1fr); gap: 1.5rem; }
+        .pillar-card {
+            background: var(--dark-3); border: 1px solid rgba(255,255,255,0.05); border-radius: 20px;
+            padding: 2rem; transition: all 0.4s ease; position: relative; overflow: hidden;
+        }
+        .pillar-card::before {
+            content: ''; position: absolute; top: 0; left: 0; right: 0; height: 3px;
+            background: var(--gradient-primary); transform: scaleX(0); transition: transform 0.4s ease;
+        }
+        .pillar-card:hover::before { transform: scaleX(1); }
+        .pillar-card:hover { transform: translateY(-8px); border-color: rgba(255,255,255,0.1); box-shadow: 0 20px 40px rgba(0,0,0,0.3); }
+        .pillar-card.active { border-color: rgba(30, 81, 40, 0.3); background: linear-gradient(180deg, rgba(30,81,40,0.1) 0%, var(--dark-3) 100%); }
+        .pillar-card.active::before { transform: scaleX(1); background: var(--gradient-primary); }
+        .pillar-icon {
+            width: 56px; height: 56px; border-radius: 16px; display: flex; align-items: center; justify-content: center;
+            font-size: 1.5rem; margin-bottom: 1.25rem;
+        }
+        .pillar-card.active .pillar-icon { background: rgba(30, 81, 40, 0.2); color: var(--secondary); }
+        .pillar-card:not(.active) .pillar-icon { background: rgba(255,255,255,0.03); color: var(--gray); }
+        .pillar-card h3 { font-family: 'Space Grotesk', sans-serif; font-size: 1.1rem; font-weight: 600; margin-bottom: 0.5rem; }
+        .pillar-card p { font-size: 0.85rem; color: var(--gray); line-height: 1.6; }
+        .pillar-status {
+            display: inline-flex; align-items: center; gap: 0.4rem; font-size: 0.7rem; font-weight: 600;
+            margin-top: 1rem; padding: 0.3rem 0.8rem; border-radius: 20px;
+        }
+        .status-live { background: rgba(74, 222, 128, 0.1); color: #4ade80; }
+        .status-soon { background: rgba(247, 183, 49, 0.1); color: var(--secondary); }
+        .status-future { background: rgba(255,255,255,0.05); color: var(--gray); }
+
+        /* BUILDCONNECT FEATURED */
+        .buildconnect-featured { padding: 6rem 2rem; background: var(--dark); position: relative; overflow: hidden; }
+        .buildconnect-featured::before {
+            content: ''; position: absolute; top: -50%; right: -20%; width: 800px; height: 800px;
+            background: radial-gradient(circle, rgba(30,81,40,0.08) 0%, transparent 70%); pointer-events: none;
+        }
+        .bc-container { max-width: 1200px; margin: 0 auto; display: grid; grid-template-columns: 1fr 1fr; gap: 4rem; align-items: center; position: relative; z-index: 2; }
+        .bc-content .section-tag { margin-bottom: 1rem; }
+        .bc-content h2 { font-family: 'Space Grotesk', sans-serif; font-size: clamp(2rem, 4vw, 2.8rem); font-weight: 700; margin-bottom: 1rem; line-height: 1.2; }
+        .bc-content h2 span { color: var(--secondary); }
+        .bc-desc { color: var(--gray-light); font-size: 1.05rem; margin-bottom: 2rem; max-width: 480px; }
+        .feature-list { display: flex; flex-direction: column; gap: 1rem; margin-bottom: 2rem; }
+        .feature-item { display: flex; align-items: center; gap: 1rem; }
+        .feature-icon {
+            width: 40px; height: 40px; border-radius: 12px; background: rgba(30, 81, 40, 0.15);
+            display: flex; align-items: center; justify-content: center; color: var(--secondary); font-size: 0.9rem; flex-shrink: 0;
+        }
+        .feature-text h4 { font-size: 0.95rem; font-weight: 600; margin-bottom: 0.2rem; }
+        .feature-text p { font-size: 0.8rem; color: var(--gray); }
+        .bc-visual { position: relative; }
+        .bc-dashboard {
+            background: var(--dark-3); border: 1px solid rgba(255,255,255,0.08); border-radius: 24px;
+            padding: 1.5rem; box-shadow: 0 25px 50px rgba(0,0,0,0.4);
+        }
+        .dashboard-header { display: flex; justify-content: space-between; align-items: center; margin-bottom: 1.5rem; padding-bottom: 1rem; border-bottom: 1px solid rgba(255,255,255,0.05); }
+        .dashboard-title { font-family: 'Space Grotesk', sans-serif; font-weight: 600; font-size: 0.9rem; }
+        .dashboard-live { display: flex; align-items: center; gap: 0.4rem; font-size: 0.75rem; color: #4ade80; }
+        .live-dot { width: 6px; height: 6px; background: #4ade80; border-radius: 50%; animation: pulse 2s infinite; }
+        .metrics-row { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1rem; margin-bottom: 1.5rem; }
+        .metric-box { background: rgba(255,255,255,0.02); border: 1px solid rgba(255,255,255,0.05); border-radius: 16px; padding: 1rem; text-align: center; }
+        .metric-value { font-family: 'Space Grotesk', sans-serif; font-size: 1.5rem; font-weight: 700; color: var(--secondary); }
+        .metric-label { font-size: 0.7rem; color: var(--gray); margin-top: 0.25rem; }
+        .chart-placeholder { height: 120px; background: linear-gradient(180deg, rgba(30,81,40,0.1) 0%, transparent 100%); border-radius: 12px; position: relative; overflow: hidden; }
+        .chart-line { position: absolute; bottom: 0; left: 0; right: 0; height: 60%; background: linear-gradient(180deg, rgba(247,183,49,0.2) 0%, transparent 100%); clip-path: polygon(0% 80%, 10% 70%, 20% 75%, 30% 60%, 40% 65%, 50% 45%, 60% 50%, 70% 30%, 80% 35%, 90% 20%, 100% 25%, 100% 100%, 0% 100%); }
+
+        /* HOW IT WORKS */
+        .how-it-works { padding: 6rem 2rem; background: var(--dark-2); }
+        .hiw-container { max-width: 1200px; margin: 0 auto; }
+        .hiw-steps { display: grid; grid-template-columns: repeat(5, 1fr); gap: 1.5rem; margin-top: 3rem; position: relative; }
+        .hiw-steps::before {
+            content: ''; position: absolute; top: 40px; left: 10%; right: 10%; height: 2px;
+            background: linear-gradient(90deg, var(--primary), var(--secondary)); opacity: 0.3; z-index: 0;
+        }
+        .hiw-step { text-align: center; position: relative; z-index: 1; }
+        .step-number {
+            width: 80px; height: 80px; border-radius: 50%; background: var(--dark-3); border: 2px solid rgba(255,255,255,0.1);
+            display: flex; align-items: center; justify-content: center; font-family: 'Space Grotesk', sans-serif;
+            font-size: 1.5rem; font-weight: 700; color: var(--secondary); margin: 0 auto 1.5rem; position: relative; transition: all 0.3s ease;
+        }
+        .hiw-step:hover .step-number { border-color: var(--secondary); box-shadow: 0 0 30px rgba(247, 183, 49, 0.2); transform: scale(1.1); }
+        .step-icon { position: absolute; bottom: -5px; right: -5px; width: 28px; height: 28px; background: var(--primary); border-radius: 50%; display: flex; align-items: center; justify-content: center; font-size: 0.7rem; color: var(--white); }
+        .step-title { font-weight: 600; font-size: 1rem; margin-bottom: 0.5rem; }
+        .step-desc { font-size: 0.8rem; color: var(--gray); line-height: 1.5; }
+
+        /* TRUST */
+        .trust { padding: 6rem 2rem; background: var(--dark); position: relative; }
+        .trust-container { max-width: 1200px; margin: 0 auto; display: grid; grid-template-columns: 1fr 1fr; gap: 4rem; align-items: center; }
+        .trust-visual { position: relative; }
+        .trust-card-stack { position: relative; width: 100%; max-width: 400px; margin: 0 auto; }
+        .trust-card { background: var(--dark-3); border: 1px solid rgba(255,255,255,0.08); border-radius: 20px; padding: 1.5rem; box-shadow: 0 10px 30px rgba(0,0,0,0.3); transition: all 0.4s ease; }
+        .trust-card-main { position: relative; z-index: 3; }
+        .trust-card-bg-1 { position: absolute; top: -15px; left: 15px; right: -15px; z-index: 2; opacity: 0.6; transform: rotate(3deg); }
+        .trust-card-bg-2 { position: absolute; top: -30px; left: 30px; right: -30px; z-index: 1; opacity: 0.3; transform: rotate(6deg); }
+        .trust-badge-row { display: flex; gap: 0.5rem; margin-bottom: 1rem; }
+        .trust-badge { display: inline-flex; align-items: center; gap: 0.3rem; padding: 0.3rem 0.8rem; border-radius: 20px; font-size: 0.7rem; font-weight: 600; }
+        .badge-verified { background: rgba(30, 81, 40, 0.2); color: #4ade80; }
+        .badge-escrow { background: rgba(247, 183, 49, 0.1); color: var(--secondary); }
+        .badge-rated { background: rgba(232, 69, 69, 0.1); color: var(--accent-light); }
+        .trust-profile { display: flex; align-items: center; gap: 1rem; margin-bottom: 1rem; }
+        .trust-avatar { width: 50px; height: 50px; border-radius: 50%; background: linear-gradient(135deg, var(--primary), var(--primary-light)); display: flex; align-items: center; justify-content: center; font-weight: 700; font-size: 1.1rem; }
+        .trust-info h4 { font-size: 0.95rem; font-weight: 600; }
+        .trust-info .stars { color: var(--secondary); font-size: 0.8rem; margin-top: 0.2rem; }
+        .trust-info .stars span { color: var(--gray); }
+        .trust-quote { font-size: 0.85rem; color: var(--gray-light); font-style: italic; line-height: 1.6; padding-left: 1rem; border-left: 2px solid var(--primary); }
+        .trust-content h2 { font-family: 'Space Grotesk', sans-serif; font-size: clamp(2rem, 4vw, 2.8rem); font-weight: 700; margin-bottom: 1rem; line-height: 1.2; }
+        .trust-content h2 span { color: var(--secondary); }
+        .trust-features { display: flex; flex-direction: column; gap: 1.25rem; margin-top: 2rem; }
+        .trust-feature { display: flex; gap: 1rem; padding: 1.25rem; background: rgba(255,255,255,0.02); border: 1px solid rgba(255,255,255,0.05); border-radius: 16px; transition: all 0.3s ease; }
+        .trust-feature:hover { background: rgba(255,255,255,0.04); border-color: rgba(255,255,255,0.1); transform: translateX(5px); }
+        .trust-feature-icon { width: 44px; height: 44px; border-radius: 12px; background: rgba(30, 81, 40, 0.15); display: flex; align-items: center; justify-content: center; color: var(--secondary); font-size: 1rem; flex-shrink: 0; }
+        .trust-feature-text h4 { font-size: 0.95rem; font-weight: 600; margin-bottom: 0.3rem; }
+        .trust-feature-text p { font-size: 0.8rem; color: var(--gray); line-height: 1.5; }
+
+        /* TESTIMONIALS */
+        .testimonials { padding: 6rem 2rem; background: var(--dark-2); }
+        .testimonials-container { max-width: 1200px; margin: 0 auto; }
+        .testimonials-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.5rem; margin-top: 3rem; }
+        .testimonial-card { background: var(--dark-3); border: 1px solid rgba(255,255,255,0.05); border-radius: 20px; padding: 2rem; transition: all 0.4s ease; }
+        .testimonial-card:hover { transform: translateY(-5px); border-color: rgba(255,255,255,0.1); box-shadow: 0 15px 30px rgba(0,0,0,0.2); }
+        .testimonial-card.featured { border-color: rgba(30, 81, 40, 0.3); background: linear-gradient(180deg, rgba(30,81,40,0.08) 0%, var(--dark-3) 100%); }
+        .testimonial-quote { font-size: 2rem; color: var(--secondary); opacity: 0.5; margin-bottom: 0.5rem; }
+        .testimonial-text { font-size: 0.9rem; color: var(--gray-light); line-height: 1.7; margin-bottom: 1.5rem; }
+        .testimonial-author { display: flex; align-items: center; gap: 1rem; }
+        .author-avatar { width: 44px; height: 44px; border-radius: 50%; background: linear-gradient(135deg, var(--primary), var(--primary-light)); display: flex; align-items: center; justify-content: center; font-weight: 700; font-size: 0.9rem; }
+        .author-info h4 { font-size: 0.9rem; font-weight: 600; }
+        .author-info p { font-size: 0.75rem; color: var(--gray); }
+
+        /* CTA */
+        .cta-section { padding: 6rem 2rem; background: var(--dark); position: relative; overflow: hidden; }
+        .cta-section::before {
+            content: ''; position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%);
+            width: 600px; height: 600px; background: radial-gradient(circle, rgba(30,81,40,0.15) 0%, transparent 70%); pointer-events: none;
+        }
+        .cta-container { max-width: 800px; margin: 0 auto; text-align: center; position: relative; z-index: 2; }
+        .cta-container h2 { font-family: 'Space Grotesk', sans-serif; font-size: clamp(2rem, 4vw, 3rem); font-weight: 700; margin-bottom: 1rem; }
+        .cta-container p { color: var(--gray-light); font-size: 1.1rem; margin-bottom: 2rem; }
+        .cta-buttons { display: flex; gap: 1rem; justify-content: center; flex-wrap: wrap; }
+        .btn-large { padding: 1.1rem 2.5rem; font-size: 1rem; }
+
+        /* FOOTER */
+        .footer { background: var(--dark-2); border-top: 1px solid rgba(255,255,255,0.05); padding: 4rem 2rem 2rem; }
+        .footer-container { max-width: 1200px; margin: 0 auto; }
+        .footer-grid { display: grid; grid-template-columns: 2fr 1fr 1fr 1fr; gap: 3rem; margin-bottom: 3rem; }
+        .footer-brand .logo { margin-bottom: 1rem; }
+        .footer-brand p { color: var(--gray); font-size: 0.85rem; line-height: 1.7; max-width: 300px; }
+        .footer-column h4 { font-family: 'Space Grotesk', sans-serif; font-size: 0.9rem; font-weight: 600; margin-bottom: 1.25rem; color: var(--white); }
+        .footer-column a { display: block; color: var(--gray); text-decoration: none; font-size: 0.85rem; margin-bottom: 0.75rem; transition: color 0.3s ease; }
+        .footer-column a:hover { color: var(--secondary); }
+        .footer-bottom { border-top: 1px solid rgba(255,255,255,0.05); padding-top: 2rem; display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 1rem; }
+        .footer-bottom p { color: var(--gray); font-size: 0.8rem; }
+        .social-links { display: flex; gap: 1rem; }
+        .social-links a { width: 36px; height: 36px; border-radius: 50%; background: rgba(255,255,255,0.05); display: flex; align-items: center; justify-content: center; color: var(--gray); text-decoration: none; transition: all 0.3s ease; font-size: 0.9rem; }
+        .social-links a:hover { background: var(--primary); color: var(--white); transform: translateY(-3px); }
+
+        /* ANIMATIONS */
+        @keyframes fadeInUp { from { opacity: 0; transform: translateY(30px); } to { opacity: 1; transform: translateY(0); } }
+        @keyframes float { 0%, 100% { transform: translateY(0); } 50% { transform: translateY(-15px); } }
+        @keyframes pulse { 0%, 100% { opacity: 1; transform: scale(1); } 50% { opacity: 0.5; transform: scale(1.2); } }
+
+        /* SCROLL REVEAL */
+        .reveal { opacity: 0; transform: translateY(40px); transition: all 0.8s ease; }
+        .reveal.active { opacity: 1; transform: translateY(0); }
+
+        /* MOBILE */
+        @media (max-width: 1024px) {
+            .pillars-grid { grid-template-columns: repeat(2, 1fr); }
+            .testimonials-grid { grid-template-columns: repeat(2, 1fr); }
+            .hiw-steps { grid-template-columns: repeat(3, 1fr); }
+            .hiw-steps::before { display: none; }
+        }
+        @media (max-width: 768px) {
+            .nav-links { display: none; }
+            .mobile-menu-btn { display: block; }
+            .hero-container { grid-template-columns: 1fr; text-align: center; }
+            .hero-stats { justify-content: center; }
+            .hero-visual { display: none; }
+            .bc-container { grid-template-columns: 1fr; }
+            .trust-container { grid-template-columns: 1fr; }
+            .trust-visual { order: 2; }
+            .pillars-grid { grid-template-columns: 1fr; }
+            .testimonials-grid { grid-template-columns: 1fr; }
+            .hiw-steps { grid-template-columns: 1fr; }
+            .footer-grid { grid-template-columns: 1fr 1fr; }
+            .hero-cta-group { flex-direction: column; align-items: center; }
+            .btn { width: 100%; justify-content: center; }
+        }
+        @media (max-width: 480px) {
+            .footer-grid { grid-template-columns: 1fr; }
+            .footer-bottom { flex-direction: column; text-align: center; }
+        }
+
+        /* Mobile Menu */
+        .mobile-menu { display: none; position: fixed; top: 0; left: 0; right: 0; bottom: 0; background: var(--dark); z-index: 999; padding: 5rem 2rem 2rem; flex-direction: column; gap: 2rem; }
+        .mobile-menu.active { display: flex; }
+        .mobile-menu a { color: var(--white); text-decoration: none; font-size: 1.5rem; font-weight: 600; padding: 1rem 0; border-bottom: 1px solid rgba(255,255,255,0.1); }
+        .mobile-menu-close { position: absolute; top: 1.5rem; right: 2rem; background: none; border: none; color: var(--white); font-size: 1.5rem; cursor: pointer; }
+    </style>
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="#" class="logo">
+                <div class="logo-icon">Z</div>
+                <div class="logo-text">Zuennokk<span>.</span></div>
+            </a>
+            <div class="nav-links">
+                <a href="#pillars">Vision</a>
+                <a href="#buildconnect">BuildConnect</a>
+                <a href="#how-it-works">How It Works</a>
+                <a href="#trust">Trust</a>
+                <a href="#" class="nav-cta">Get BuildConnect</a>
+            </div>
+            <button class="mobile-menu-btn" onclick="toggleMobileMenu()">
+                <i class="fas fa-bars"></i>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Mobile Menu -->
+    <div class="mobile-menu" id="mobileMenu">
+        <button class="mobile-menu-close" onclick="toggleMobileMenu()">
+            <i class="fas fa-times"></i>
+        </button>
+        <a href="#pillars" onclick="toggleMobileMenu()">Vision</a>
+        <a href="#buildconnect" onclick="toggleMobileMenu()">BuildConnect</a>
+        <a href="#how-it-works" onclick="toggleMobileMenu()">How It Works</a>
+        <a href="#trust" onclick="toggleMobileMenu()">Trust</a>
+        <a href="#" onclick="toggleMobileMenu()">Get BuildConnect</a>
+    </div>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero-bg-pattern"></div>
+        <div class="hero-grid-lines"></div>
+        <div class="hero-container">
+            <div class="hero-content">
+                <div class="hero-badge">
+                    <i class="fas fa-bolt"></i>
+                    Flagship Product Now Live in Lagos
+                </div>
+                <h1>
+                    Building Africa's<br>
+                    <span class="highlight">Digital Infrastructure</span>
+                </h1>
+                <p class="hero-subtitle">
+                    Zuennokk Technologies is transforming how Nigeria works — starting with BuildConnect, 
+                    the trusted marketplace connecting verified construction workers with employers.
+                </p>
+                <div class="hero-cta-group">
+                    <a href="#buildconnect" class="btn btn-primary">
+                        <i class="fas fa-rocket"></i>
+                        Explore BuildConnect
+                    </a>
+                    <a href="#pillars" class="btn btn-secondary">
+                        <i class="fas fa-play"></i>
+                        Our Vision
+                    </a>
+                </div>
+                <div class="hero-stats">
+                    <div class="stat-item">
+                        <span class="stat-number">5,000+</span>
+                        <span class="stat-label">Verified Workers</span>
+                    </div>
+                    <div class="stat-item">
+                        <span class="stat-number">200+</span>
+                        <span class="stat-label">Active Employers</span>
+                    </div>
+                    <div class="stat-item">
+                        <span class="stat-number">1,000+</span>
+                        <span class="stat-label">Jobs Completed</span>
+                    </div>
+                </div>
+            </div>
+            <div class="hero-visual">
+                <div class="phone-mockup">
+                    <div class="phone-notch"></div>
+                    <div class="phone-screen">
+                        <div class="app-header">
+                            <div class="app-logo-small">Build<span>Connect</span></div>
+                            <div class="notification-dot"></div>
+                        </div>
+                        <div class="job-card">
+                            <div class="job-card-header">
+                                <span class="job-title">Mason Needed</span>
+                                <span class="job-rate">₦8,500/day</span>
+                            </div>
+                            <div class="job-meta">
+                                <span><i class="fas fa-map-marker-alt"></i> Lekki</span>
+                                <span><i class="fas fa-clock"></i> 5 days</span>
+                            </div>
+                            <div class="verified-badge">
+                                <i class="fas fa-shield-alt"></i> Payment Secured
+                            </div>
+                        </div>
+                        <div class="job-card">
+                            <div class="job-card-header">
+                                <span class="job-title">Electrician</span>
+                                <span class="job-rate">₦12,000/day</span>
+                            </div>
+                            <div class="job-meta">
+                                <span><i class="fas fa-map-marker-alt"></i> Ikoyi</span>
+                                <span><i class="fas fa-clock"></i> 3 days</span>
+                            </div>
+                            <div class="verified-badge">
+                                <i class="fas fa-shield-alt"></i> Payment Secured
+                            </div>
+                        </div>
+                        <div class="job-card">
+                            <div class="job-card-header">
+                                <span class="job-title">Plumber</span>
+                                <span class="job-rate">₦10,000/day</span>
+                            </div>
+                            <div class="job-meta">
+                                <span><i class="fas fa-map-marker-alt"></i> VI</span>
+                                <span><i class="fas fa-clock"></i> 2 days</span>
+                            </div>
+                            <div class="verified-badge">
+                                <i class="fas fa-shield-alt"></i> Payment Secured
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="floating-card floating-card-1">
+                    <div class="escrow-indicator">
+                        <i class="fas fa-lock"></i>
+                        <span>Escrow Active: <span class="escrow-amount">₦425,000</span></span>
+                    </div>
+                </div>
+                <div class="floating-card floating-card-2">
+                    <div style="display: flex; align-items: center; gap: 10px;">
+                        <div style="width: 36px; height: 36px; border-radius: 50%; background: linear-gradient(135deg, var(--primary), var(--primary-light)); display: flex; align-items: center; justify-content: center; font-weight: 700; font-size: 0.8rem;">AO</div>
+                        <div>
+                            <div style="font-size: 0.8rem; font-weight: 600;">Adebola O.</div>
+                            <div style="font-size: 0.7rem; color: var(--gray);">Verified Mason • 4.9★</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Pillars Section -->
+    <section class="pillars" id="pillars">
+        <div class="section-header reveal">
+            <div class="section-tag">The Zuennokk Vision</div>
+            <h2 class="section-title">Four Pillars. One Mission.</h2>
+            <p class="section-desc">We're building the digital infrastructure that will power Africa's future — starting with the construction industry.</p>
+        </div>
+        <div class="pillars-grid">
+            <div class="pillar-card active reveal">
+                <div class="pillar-icon"><i class="fas fa-hard-hat"></i></div>
+                <h3>Construction Tech</h3>
+                <p>BuildConnect — connecting verified workers with employers through trust, technology, and escrow payments.</p>
+                <span class="pillar-status status-live"><i class="fas fa-circle" style="font-size: 0.5rem;"></i> Live Now</span>
+            </div>
+            <div class="pillar-card reveal">
+                <div class="pillar-icon"><i class="fas fa-broadcast-tower"></i></div>
+                <h3>Media</h3>
+                <p>Content platforms that amplify African innovation stories and tech education across the continent.</p>
+                <span class="pillar-status status-soon"><i class="fas fa-clock" style="font-size: 0.6rem;"></i> Coming 2027</span>
+            </div>
+            <div class="pillar-card reveal">
+                <div class="pillar-icon"><i class="fas fa-graduation-cap"></i></div>
+                <h3>Education</h3>
+                <p>Skills training, certification programs, and vocational tech education for Africa's informal workforce.</p>
+                <span class="pillar-status status-soon"><i class="fas fa-clock" style="font-size: 0.6rem;"></i> Coming 2027</span>
+            </div>
+            <div class="pillar-card reveal">
+                <div class="pillar-icon"><i class="fas fa-brain"></i></div>
+                <h3>AI Innovation</h3>
+                <p>AI solutions for African markets: matching algorithms, predictive labor demand, voice/SMS interfaces.</p>
+                <span class="pillar-status status-future"><i class="fas fa-rocket" style="font-size: 0.6rem;"></i> Future Roadmap</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- BuildConnect Featured -->
+    <section class="buildconnect-featured" id="buildconnect">
+        <div class="bc-container">
+            <div class="bc-content reveal">
+                <div class="section-tag">Flagship Product</div>
+                <h2>BuildConnect <span>Nigeria</span></h2>
+                <p class="bc-desc">
+                    The trusted construction labor marketplace. Verified workers. Escrow payments. 
+                    No more chasing payment. No more guessing who to hire.
+                </p>
+                <div class="feature-list">
+                    <div class="feature-item">
+                        <div class="feature-icon"><i class="fas fa-id-card"></i></div>
+                        <div class="feature-text">
+                            <h4>ID Verification</h4>
+                            <p>Every worker verified with NIN, guarantor checks, and skill validation</p>
+                        </div>
+                    </div>
+                    <div class="feature-item">
+                        <div class="feature-icon"><i class="fas fa-shield-alt"></i></div>
+                        <div class="feature-text">
+                            <h4>Escrow Payments</h4>
+                            <p>Employers deposit before work starts. Workers get paid on completion.</p>
+                        </div>
+                    </div>
+                    <div class="feature-item">
+                        <div class="feature-icon"><i class="fas fa-map-marker-alt"></i></div>
+                        <div class="feature-text">
+                            <h4>GPS Check-ins</h4>
+                            <p>Proof of attendance with location verification and photo upload</p>
+                        </div>
+                    </div>
+                    <div class="feature-item">
+                        <div class="feature-icon"><i class="fas fa-star"></i></div>
+                        <div class="feature-text">
+                            <h4>Ratings & Reviews</h4>
+                            <p>Build reputation with every job. Quality workers rise to the top.</p>
+                        </div>
+                    </div>
+                </div>
+                <a href="#" class="btn btn-primary">
+                    <i class="fab fa-google-play"></i>
+                    Download on Google Play
+                </a>
+            </div>
+            <div class="bc-visual reveal">
+                <div class="bc-dashboard">
+                    <div class="dashboard-header">
+                        <span class="dashboard-title">Live Dashboard</span>
+                        <span class="dashboard-live"><span class="live-dot"></span>Real-time</span>
+                    </div>
+                    <div class="metrics-row">
+                        <div class="metric-box">
+                            <div class="metric-value">5,247</div>
+                            <div class="metric-label">Workers</div>
+                        </div>
+                        <div class="metric-box">
+                            <div class="metric-value">218</div>
+                            <div class="metric-label">Employers</div>
+                        </div>
+                        <div class="metric-box">
+                            <div class="metric-value">1,083</div>
+                            <div class="metric-label">Matches</div>
+                        </div>
+                    </div>
+                    <div class="chart-placeholder">
+                        <div class="chart-line"></div>
+                    </div>
+                    <div style="margin-top: 1rem; display: flex; justify-content: space-between; align-items: center; font-size: 0.75rem; color: var(--gray);">
+                        <span>Weekly Growth</span>
+                        <span style="color: #4ade80;">+23% <i class="fas fa-arrow-up"></i></span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- How It Works -->
+    <section class="how-it-works" id="how-it-works">
+        <div class="hiw-container">
+            <div class="section-header reveal">
+                <div class="section-tag">Simple Process</div>
+                <h2 class="section-title">How BuildConnect Works</h2>
+                <p class="section-desc">From posting a job to getting paid — five simple steps.</p>
+            </div>
+            <div class="hiw-steps">
+                <div class="hiw-step reveal">
+                    <div class="step-number">1<div class="step-icon"><i class="fas fa-edit"></i></div></div>
+                    <h3 class="step-title">Post</h3>
+                    <p class="step-desc">Employer posts job with skills, location, and pay rate</p>
+                </div>
+                <div class="hiw-step reveal">
+                    <div class="step-number">2<div class="step-icon"><i class="fas fa-search"></i></div></div>
+                    <h3 class="step-title">Match</h3>
+                    <p class="step-desc">Smart algorithm finds best verified workers nearby</p>
+                </div>
+                <div class="hiw-step reveal">
+                    <div class="step-number">3<div class="step-icon"><i class="fas fa-handshake"></i></div></div>
+                    <h3 class="step-title">Hire</h3>
+                    <p class="step-desc">Employer reviews, interviews, and hires the best fit</p>
+                </div>
+                <div class="hiw-step reveal">
+                    <div class="step-number">4<div class="step-icon"><i class="fas fa-lock"></i></div></div>
+                    <h3 class="step-title">Secure</h3>
+                    <p class="step-desc">Payment deposited to escrow before work begins</p>
+                </div>
+                <div class="hiw-step reveal">
+                    <div class="step-number">5<div class="step-icon"><i class="fas fa-check-circle"></i></div></div>
+                    <h3 class="step-title">Complete</h3>
+                    <p class="step-desc">Work done, both confirm, payment released to worker</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Trust Section -->
+    <section class="trust" id="trust">
+        <div class="trust-container">
+            <div class="trust-visual reveal">
+                <div class="trust-card-stack">
+                    <div class="trust-card trust-card-bg-2">
+                        <div class="trust-badge-row"><span class="trust-badge badge-verified"><i class="fas fa-check"></i> Verified</span></div>
+                    </div>
+                    <div class="trust-card trust-card-bg-1">
+                        <div class="trust-badge-row">
+                            <span class="trust-badge badge-verified"><i class="fas fa-check"></i> Verified</span>
+                            <span class="trust-badge badge-escrow"><i class="fas fa-lock"></i> Escrow</span>
+                        </div>
+                    </div>
+                    <div class="trust-card trust-card-main">
+                        <div class="trust-badge-row">
+                            <span class="trust-badge badge-verified"><i class="fas fa-check"></i> Verified</span>
+                            <span class="trust-badge badge-escrow"><i class="fas fa-lock"></i> Escrow</span>
+                            <span class="trust-badge badge-rated"><i class="fas fa-star"></i> 4.9</span>
+                        </div>
+                        <div class="trust-profile">
+                            <div class="trust-avatar">AO</div>
+                            <div class="trust-info">
+                                <h4>Adebola Ogunleye</h4>
+                                <div class="stars"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><span>(47 reviews)</span></div>
+                            </div>
+                        </div>
+                        <p class="trust-quote">"Since joining BuildConnect, I haven't had to chase anyone for payment. The escrow system changed everything for me and my family."</p>
+                    </div>
+                </div>
+            </div>
+            <div class="trust-content reveal">
+                <div class="section-tag">Why Trust Us</div>
+                <h2>Built on <span>Trust</span>, Powered by Tech</h2>
+                <p class="bc-desc">
+                    In an industry plagued by payment delays and unreliable hires, we've built the infrastructure 
+                    that protects both sides. Every feature designed around one question: "How do we build trust?"
+                </p>
+                <div class="trust-features">
+                    <div class="trust-feature">
+                        <div class="trust-feature-icon"><i class="fas fa-user-shield"></i></div>
+                        <div class="trust-feature-text">
+                            <h4>Verified Identity</h4>
+                            <p>NIN, passport, or driver's license + guarantor verification before any worker can accept jobs</p>
+                        </div>
+                    </div>
+                    <div class="trust-feature">
+                        <div class="trust-feature-icon"><i class="fas fa-money-bill-wave"></i></div>
+                        <div class="trust-feature-text">
+                            <h4>Escrow Protection</h4>
+                            <p>Employer deposits payment before work starts. Worker sees "Payment Secured" badge.</p>
+                        </div>
+                    </div>
+                    <div class="trust-feature">
+                        <div class="trust-feature-icon"><i class="fas fa-gavel"></i></div>
+                        <div class="trust-feature-text">
+                            <h4>Dispute Resolution</h4>
+                            <p>Formal dispute process with evidence upload, admin review, and fair resolution within 7 days</p>
+                        </div>
+                    </div>
+                    <div class="trust-feature">
+                        <div class="trust-feature-icon"><i class="fas fa-mobile-alt"></i></div>
+                        <div class="trust-feature-text">
+                            <h4>USSD & SMS Fallback</h4>
+                            <p>Works even without smartphones. Job alerts via SMS. USSD menu for basic actions.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials -->
+    <section class="testimonials">
+        <div class="testimonials-container">
+            <div class="section-header reveal">
+                <div class="section-tag">Real Stories</div>
+                <h2 class="section-title">What Our Users Say</h2>
+                <p class="section-desc">From construction sites across Lagos — real people, real impact.</p>
+            </div>
+            <div class="testimonials-grid">
+                <div class="testimonial-card reveal">
+                    <div class="testimonial-quote">"</div>
+                    <p class="testimonial-text">Before BuildConnect, I'd spend 3 days looking for a good mason. Now I post in the morning and hire by afternoon. The verification badge gives me confidence.</p>
+                    <div class="testimonial-author">
+                        <div class="author-avatar">OC</div>
+                        <div class="author-info"><h4>Obinna Chukwu</h4><p>Contractor, Lekki</p></div>
+                    </div>
+                </div>
+                <div class="testimonial-card featured reveal">
+                    <div class="testimonial-quote">"</div>
+                    <p class="testimonial-text">I've been a carpenter for 15 years. BuildConnect is the first platform that treats us with respect. Payment comes on time, every time. My children notice the difference.</p>
+                    <div class="testimonial-author">
+                        <div class="author-avatar">SA</div>
+                        <div class="author-info"><h4>Sunday Adeyemi</h4><p>Master Carpenter, Ikoyi</p></div>
+                    </div>
+                </div>
+                <div class="testimonial-card reveal">
+                    <div class="testimonial-quote">"</div>
+                    <p class="testimonial-text">The escrow system eliminated my biggest fear — paying upfront and the worker not showing up. Now I know my money is safe until the job is done.</p>
+                    <div class="testimonial-author">
+                        <div class="author-avatar">FO</div>
+                        <div class="author-info"><h4>Fatima Okafor</h4><p>Property Developer, VI</p></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="cta-section">
+        <div class="cta-container reveal">
+            <h2>Ready to Transform How You Build?</h2>
+            <p>Join 5,000+ verified workers and 200+ employers already using BuildConnect across Lagos.</p>
+            <div class="cta-buttons">
+                <a href="#" class="btn btn-primary btn-large">
+                    <i class="fab fa-google-play"></i>
+                    Download BuildConnect
+                </a>
+                <a href="#" class="btn btn-secondary btn-large">
+                    <i class="fas fa-envelope"></i>
+                    Partner With Us
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <a href="#" class="logo">
+                        <div class="logo-icon">Z</div>
+                        <div class="logo-text">Zuennokk<span>.</span></div>
+                    </a>
+                    <p>Building Africa's digital infrastructure. Starting with construction, expanding into media, education, and AI innovation.</p>
+                </div>
+                <div class="footer-column">
+                    <h4>Products</h4>
+                    <a href="#">BuildConnect</a>
+                    <a href="#">For Workers</a>
+                    <a href="#">For Employers</a>
+                    <a href="#">API Access</a>
+                </div>
+                <div class="footer-column">
+                    <h4>Company</h4>
+                    <a href="#">About Zuennokk</a>
+                    <a href="#">Careers</a>
+                    <a href="#">Press</a>
+                    <a href="#">Contact</a>
+                </div>
+                <div class="footer-column">
+                    <h4>Legal</h4>
+                    <a href="#">Privacy Policy</a>
+                    <a href="#">Terms of Service</a>
+                    <a href="#">NDPA Compliance</a>
+                    <a href="#">IP Protection</a>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 Zuennokk Technologies Ltd. All rights reserved. BuildConnect is a product of Zuennokk.</p>
+                <div class="social-links">
+                    <a href="#"><i class="fab fa-twitter"></i></a>
+                    <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                    <a href="#"><i class="fab fa-instagram"></i></a>
+                    <a href="#"><i class="fab fa-facebook-f"></i></a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Navbar scroll effect
+        window.addEventListener('scroll', function() {
+            const navbar = document.getElementById('navbar');
+            if (window.scrollY > 50) {
+                navbar.classList.add('scrolled');
+            } else {
+                navbar.classList.remove('scrolled');
+            }
+        });
+
+        // Mobile menu toggle
+        function toggleMobileMenu() {
+            const menu = document.getElementById('mobileMenu');
+            menu.classList.toggle('active');
+        }
+
+        // Scroll reveal
+        const revealElements = document.querySelectorAll('.reveal');
+        const revealObserver = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('active');
+                }
+            });
+        }, { threshold: 0.1 });
+
+        revealElements.forEach(el => revealObserver.observe(el));
+    </script>
+</body>
+</html>

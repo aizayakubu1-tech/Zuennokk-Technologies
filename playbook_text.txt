@@ -1,0 +1,1484 @@
+--- PAGE 1 ---
+CONFIDENTIAL - INTERNAL USE ONLY
+ZUENNOKK PRESENTS
+BuildConnect
+Nigeria
+90-Day Launch Playbook
+Daily Execution Plan for Team & Founders
+Parent Company: Zuennokk Technologies Ltd
+Product: BuildConnect Nigeria
+Version: 1.0  |  Date: June 2026
+Classification: Confidential
+Prepared For: Zuennokk Founding Team
+ZUENNOKK
+Infrastructure  •  Technology  •  Media
+Education  •  AI Innovation  •  Africa
+PHASES COVERED
+Pre-Build Setup  •  Foundation (4 wks)
+Trust & Payments (4 wks)  •  Beta Launch (4 wks)
+IP Protection Guide  •  Budget Tracker
+
+--- PAGE 2 ---
+Table of Contents
+1. Executive Summary
+2. How to Protect Your Idea (IP Guide)
+2.1 Immediate Protection Steps
+2.2 Nigerian IP Framework
+2.3 Team Contracts & NDAs
+2.4 Data Protection Compliance
+3. Pre-Build Phase (Day -14 to Day 0)
+Week -2: Legal & Company Setup
+Week -1: Team & Infrastructure
+4. Phase 1: Foundation (Day 1-28)
+Week 1: Core Infrastructure
+Week 2: Job Core System
+Week 3: Matching & Communication
+Week 4: Integration & Testing
+5. Phase 2: Trust & Payments (Day 29-56)
+Week 5: Verification System
+Week 6: Payments Foundation
+
+--- PAGE 3 ---
+Week 7: Completion & Disputes
+Week 8: Optimization
+6. Phase 3: Beta & Launch (Day 57-90)
+Week 9: Beta Testing
+Week 10: Analytics & Admin
+Week 11: Launch Prep
+Week 12: Public Launch
+7. Team Roles & Responsibilities
+8. Budget Tracker
+9. Risk Mitigation
+10. Key Contacts & Resources
+
+--- PAGE 4 ---
+1. Executive Summary
+4
+1. Executive Summary
+BuildConnect Nigeria is the flagship product of Zuennokk Technologies Ltd — a technology
+company focused on building infrastructure, media, education, and AI-driven innovation across
+Nigeria and Africa. BuildConnect is a digital marketplace that connects verified construction
+workers (masons, carpenters, electricians, plumbers, etc.) with employers and contractors in Lagos,
+Nigeria. The platform solves two critical problems: workers struggle to find reliable work and get
+paid fairly, while employers waste days searching for qualified labor and dealing with no-shows.
+Mission
+Connect. Build. Earn. Transform how Nigeria's construction industry finds and manages labor
+through trust, technology, and transparency.
+What This Document Contains
+This playbook provides a day-by-day execution plan for launching BuildConnect within 90 days. It
+covers every task across legal setup, product development, team coordination, IP protection, and
+go-to-market activities. Each day includes specific deliverables so every team member knows
+exactly what to work on.
+Success Metrics at Day 90
+Metric Target Measurement
+Registered Workers 5,000 Platform user count
+Active Employers 200 Companies posting jobs
+Completed Job Matches 1,000 Jobs with payment released
+Worker Retention (Week 4) 70% Workers still active after 4 weeks
+Employer Satisfaction 85% Post-job rating survey
+App Store Rating 4.0+ stars Google Play rating
+90-Day Roadmap at a Glance
+Phase Timeline Focus Budget
+
+--- PAGE 5 ---
+1. Executive Summary
+5
+Pre-Build Day -14 to 0 Legal, IP, team hiring, tools $3,000
+Phase 1: Foundation Day 1-28 Auth, profiles, job system, matching $15,000
+Phase 2: Trust & Payments Day 29-56 Verification, escrow, ratings, payouts $15,000
+Phase 3: Beta & Launch Day 57-90 Beta testing, analytics, public launch $27,000
+TOTAL 90 Days $60,000
+Critical Note for Founders
+Read Section 2 (IP Protection) immediately. Execute those steps in parallel with development.
+Your idea is only protected when expressed in tangible form and secured with proper legal
+instruments.
+
+--- PAGE 6 ---
+2. How to Protect Your Idea (IP Guide)
+6
+2. How to Protect Your Idea (IP Guide)
+You cannot legally protect a raw idea. Nigerian law, like most jurisdictions worldwide, only protects
+ideas once they are expressed in a tangible form (code, designs, documents, contracts). This
+section outlines exactly what to do, in what order, and how much it costs to secure BuildConnect's
+intellectual property in Nigeria.
+The Golden Rule
+An idea for a construction labor marketplace cannot be protected. But the source code, UI/UX
+designs, database schema, business name, logo, and confidential algorithms can all be
+protected. Execution creates protection.
+2.1 Immediate Protection Steps (Do These First)
+1 Register the Company with CAC (Day -14)
+Incorporate "Zuennokk Technologies Ltd" with the Corporate Affairs Commission. Cost:
+~N30,000. Timeline: 1-2 weeks. This gives your business legal identity and is prerequisite for
+all other IP registrations. BuildConnect Nigeria will operate as the flagship product brand under
+Zuennokk.
+2 Trademark "Zuennokk" and "BuildConnect" (Day -12)
+File trademark application for "Zuennokk" (parent company) and "BuildConnect" (product)
+names and logos under Class 42 (software services) and Class 35 (business/employment
+services) at the Trademarks, Patents and Designs Registry. Cost: ~N70,000 per class. Valid for
+7 years, renewable indefinitely. Securing Zuennokk first protects your umbrella brand for future
+products.
+3 Copyright Registration for Code & Designs (Day -10)
+Register your source code, UI/UX wireframes, and database schema as literary and artistic
+works with the Nigerian Copyright Commission. Under the Copyright Act 2022, computer
+programs are classified as literary works. Cost: ~N20,000. Protection is automatic upon
+creation, but registration strengthens enforcement.
+
+--- PAGE 7 ---
+2. How to Protect Your Idea (IP Guide)
+7
+4 Domain Name Registration (Day -14)
+Secure zuennokk.ng, zuennokk.com, buildconnect.ng, buildconnect.com.ng, and related
+domains immediately via a reliable registrar. Also secure social media handles (@zuennokk and
+@buildconnectng) across all platforms. Zuennokk domains protect your parent brand;
+BuildConnect domains protect your product brand.
+5 NDAs for All Team Members (Day -7)
+Every person who sees internal documents, code, or strategy must sign a Non-Disclosure
+Agreement before receiving any information. This includes co-founders, developers, designers,
+advisors, and contractors. Use a Nigerian lawyer to draft.
+6 Employment Contracts with IP Clauses (Day -7)
+All employment contracts must include: (a) all work product belongs to the company, (b)
+assignment of all IP rights, (c) non-compete for 12 months post-employment, (d) confidentiality
+obligations.
+7 Trade Secret Protection for Algorithms (Day 1)
+Keep your matching algorithm, scoring logic, and business intelligence as trade secrets. Under
+Nigeria's NIPPS 2025/2026 framework, trade secrets are the recommended protection
+method for software algorithms. Do not publish or open-source these components.
+2.2 Nigerian IP Framework for Software Startups
+IP Type What It Protects Law Duration Cost (Naira)
+Copyright Source code, UI designs,
+documentation
+Copyright Act
+2022
+Lifetime + 70
+yrs
+N20,000
+Trademark Brand name, logo, slogan Trademarks Act
+2004
+7 yrs
+(renewable)
+N70,000/class
+Patent Novel inventions (not
+software logic)
+Patents &
+Designs Act
+20 yrs N100,000+
+Trade Secret Algorithms, business
+methods
+Contract law +
+NIPPS
+As long as
+secret
+Cost of NDAs
+only
+Industrial
+Design
+App interface visual design Patents &
+Designs Act
+15 yrs N50,000
+
+--- PAGE 8 ---
+2. How to Protect Your Idea (IP Guide)
+8
+NIPPS 2025/2026 Strategy
+The National Intellectual Property Policy and Strategy explicitly encourages startups to favor
+Copyright and Trade Secrets over Patents for software. Copyright is automatic upon creation
+(faster than patents which face backlogs), and trade secrets protect your "secret sauce"
+without requiring public disclosure.
+2.3 Team Contracts & NDAs
+Every person involved with BuildConnect must sign appropriate agreements before receiving any
+confidential information:
+NDA (before pitch)
+Person Type Documents Required Key Clauses
+Co-Founders Founders Agreement, NDA Equity split, IP assignment, vesting, non-
+compete
+Employees Employment Contract, NDA IP assignment, confidentiality, termination
+Contractors Consultancy Agreement, NDA Work-for-hire, IP ownership, deliverables
+Advisors Advisor Agreement, NDA Confidentiality, equity (if any), non-compete
+Investors
+(early)
+Confidentiality on financials, strategy,
+tech
+Warning: Common IP Mistakes
+Using generic contract templates without Nigerian law context
+Failing to assign IP from contractors (they own what they build by default)
+Open-sourcing code without understanding the license implications
+Sharing pitch decks without confidentiality notices
+Delaying trademark registration (someone else can register first)
+2.4 Data Protection Compliance (NDPA 2023)
+BuildConnect collects personal data (names, phone numbers, locations, ID documents, bank
+details). Under the Nigeria Data Protection Act 2023, you must comply with these requirements:
+
+--- PAGE 9 ---
+2. How to Protect Your Idea (IP Guide)
+9
+Requirement Deadline Action
+Privacy Policy Before first user signup Publish clear privacy policy on app and website
+Data Protection Officer Within 6 months of launch Appoint a DPO (can be internal or external)
+Consent Mechanism Day 1 Explicit user consent before collecting any data
+Data Audit First 6 months, then annual Conduct data protection audit, file with NDPC
+Security Measures Day 1 Encrypt data, secure servers, access controls
+Breach Notification Within 72 hours Report any data breach to NDPC within 72 hours
+NDPA Penalties
+Non-compliance can result in fines of 2% of annual turnover or N10,000,000 (whichever is
+higher), plus reputational damage and potential investor concerns. Budget N200,000 for initial
+compliance setup.
+
+--- PAGE 10 ---
+3. Pre-Build Phase (Day -14 to Day 0)
+10
+3. Pre-Build Phase (Day -14 to Day 0)
+These two weeks are about legal foundation, team assembly, tool setup, and infrastructure
+preparation. Do not skip these steps. Building on a weak foundation will cost 10x more to fix later.
+Week -2: Legal & Company Setup (Day -14 to Day -8)
+Day -14 (Monday) - Company Registration Begins
+Founder: Submit CAC incorporation documents for "Zuennokk Technologies Ltd" (RC number).
+BuildConnect Nigeria will operate as a product brand under Zuennokk. Prepare: memorandum/articles
+of association, Form CAC 1.1, valid IDs, passport photos. Cost: N30,000. Use an accredited CAC
+agent or lawyer.
+Founder: Register domain names: buildconnect.ng, buildconnect.com.ng. Cost: ~N15,000/year.
+Founder: Create company email accounts (Google Workspace). Cost: $6/user/month.
+Founder: Open corporate bank account (requires CAC certificate and TIN). Start with any major
+Nigerian bank (GTBank, Access, First Bank).
+Day -13 (Tuesday) - Trademark Filing
+Lawyer: Conduct trademark availability search for "BuildConnect" at Trademarks Registry.
+Lawyer: File trademark application under Class 42 (computer software) and Class 35 (employment
+services). Cost: N140,000 total.
+Founder: Secure @buildconnectng on Twitter, Instagram, Facebook, LinkedIn.
+Founder: Document the complete business concept, features, and competitive analysis in a dated
+document. This creates evidence of creation date for copyright purposes.
+Day -12 (Wednesday) - Copyright & Legal Documents
+Lawyer: File copyright registration for: (a) business plan document, (b) wireframe designs, (c)
+database schema, (d) source code (as it becomes available). Nigerian Copyright Commission. Cost:
+N20,000.
+Lawyer: Draft Zuennokk Founder Agreement with IP assignment, equity split, vesting schedule (4-year
+vest, 1-year cliff). All future products under Zuennokk are covered.
+Lawyer: Draft standard NDA template for employees, contractors, and advisors — Zuennokk-
+branded, covering all current and future products.
+Lawyer: Draft Employment Agreement template with IP ownership clauses assigning all work product
+to Zuennokk Technologies Ltd.
+Founder: Sign Founder Agreement. All Zuennokk co-founders must sign.
+
+--- PAGE 11 ---
+3. Pre-Build Phase (Day -14 to Day 0)
+11
+Day -11 (Thursday) - Tax & Compliance Setup
+Founder/Accountant: Obtain Tax Identification Number (TIN) from FIRS. This is required for
+corporate bank account and payment processor setup.
+Founder: Register for VAT (if applicable to your revenue model).
+Founder: Apply for Paystack business account (for payment processing). Requires CAC certificate,
+TIN, bank account. Start application early as verification takes time.
+Founder: Apply for Africa's Talking account (for SMS/USSD). Requires business registration.
+Day -10 (Friday) - Privacy & Data Protection
+Lawyer: Draft Privacy Policy compliant with NDPA 2023. Must cover: data collected, purpose,
+consent, retention, user rights, third-party sharing, security measures, breach notification, contact
+details.
+Lawyer: Draft Terms of Service for the platform.
+Founder: Document data flow: what data is collected, where stored, who has access, retention
+periods. Required for NDPA compliance audit.
+Founder: Set up password manager (1Password or Bitwarden) for team. Enforce strong passwords
+and 2FA on all accounts.
+Day -9 & -8 (Weekend) - Planning & Research
+Founder: Conduct final validation: interview 5 construction workers and 2 employers. Confirm
+willingness to use platform and pay 7% fee.
+Founder: Identify 3-4 construction sites in Lekki/Ikoyi for beta testing (Week 9).
+Founder: Research competitor apps currently in market. Document their features, weaknesses, user
+reviews.
+Founder: Prepare job descriptions for hiring engineers (Week -1).
+
+--- PAGE 12 ---
+3. Pre-Build Phase (Day -14 to Day 0)
+12
+Week -1: Team & Infrastructure (Day -7 to Day 0)
+Day -7 (Monday) - Development Environment Setup
+CTO/Lead Dev: Set up GitHub organization and private repositories: buildconnect-backend,
+buildconnect-mobile, buildconnect-web, buildconnect-admin.
+CTO/Lead Dev: Configure branch protection rules. All code must go through pull request review.
+CTO/Lead Dev: Set up CI/CD pipeline (GitHub Actions or similar). Automated testing on every push.
+CTO/Lead Dev: Set up AWS account (use South Africa region - closest to Nigeria). Configure billing
+alerts.
+CTO/Lead Dev: Set up staging environment on AWS. Ubuntu server, PostgreSQL, Redis, Node.js.
+CTO/Lead Dev: Set up error tracking (Sentry) and monitoring (Datadog or AWS CloudWatch).
+Day -6 (Tuesday) - Team Onboarding
+All New Hires: Sign Employment Agreement and NDA before receiving any access.
+All New Hires: Set up development machines: Node.js 20+, PostgreSQL 15, Redis, React Native CLI,
+Android Studio, Xcode (for iOS builds).
+CTO: Grant repository access, share documentation, conduct architecture walkthrough.
+Product Manager: Share complete product requirements document (PRD) based on wireframes and
+user stories.
+Designer: Set up Figma workspace with design system, component library, and all screen
+wireframes.
+Day -5 (Wednesday) - Design System & API Planning
+Designer: Finalize color palette (Primary: #1E5128, Secondary: #F7B731, Accent: #E84545),
+typography, spacing system, and component library in Figma.
+Designer: Create high-fidelity mockups for: splash screen, registration, OTP, profile setup, worker
+dashboard, job feed.
+CTO: Design API specification (RESTful). Document all endpoints, request/response formats,
+authentication (JWT), error codes.
+Backend Dev: Review database schema (from existing documentation), set up PostgreSQL with
+PostGIS extension on staging.
+Backend Dev: Run database migrations, apply seed data for skills categories.
+
+--- PAGE 13 ---
+3. Pre-Build Phase (Day -14 to Day 0)
+13
+Day -4 (Thursday) - Third-Party Services
+CTO: Create Africa's Talking account, obtain API keys for SMS OTP. Test SMS delivery to Nigerian
+numbers.
+CTO: Set up AWS S3 bucket for image storage. Configure CloudFront CDN. Set up CORS policies.
+CTO: Set up Firebase project for push notifications. Obtain server key and configuration file.
+CTO: Apply for Paystack business account (if not done). Submit all required documentation.
+Backend Dev: Implement SMS service wrapper module using Africa's Talking SDK.
+Day -3 (Friday) - Architecture Finalization
+CTO: Finalize system architecture diagram: load balancer, API servers, database (primary + replica),
+Redis cache, S3, CDN.
+Backend Dev: Set up project structure: Express.js, folder organization (routes, controllers, models,
+services, middleware, utils).
+Backend Dev: Implement basic middleware: error handling, request validation, logging (Winston), rate
+limiting.
+Mobile Dev: Initialize React Native project. Set up navigation (React Navigation), state management
+(Zustand or Redux Toolkit).
+Frontend Dev: Initialize Next.js 14 project. Set up Tailwind CSS, shadcn/ui components.
+Day -2 & -1 (Weekend) - Final Prep
+Product Manager: Finalize sprint backlog for Week 1. Prioritize user stories, assign story points.
+Product Manager: Set up project management tool (Jira, Linear, or Trello). Create boards, add team
+members.
+Operations Lead: Identify 20 construction workers for initial user interviews and beta recruitment.
+Operations Lead: Identify 5 small contractors/employers for beta testing.
+All: Sprint 1 kickoff meeting Monday morning (Day 1). Review goals, clarify doubts, confirm
+commitments.
+Day 0 (Sunday) - Sprint 0 Review
+CTO: Verify all repositories are initialized, CI/CD is working, staging environment is accessible.
+Founder: Confirm CAC registration is in progress, trademark filed, domains secured.
+All: Confirm tool access, Slack/Discord workspace joined, calendar invites accepted.
+
+--- PAGE 14 ---
+4. Phase 1: Foundation (Day 1 to Day 28)
+14
+4. Phase 1: Foundation (Day 1 to Day 28)
+The Foundation Phase builds the core infrastructure: user authentication, profiles, job posting,
+discovery, and basic matching. By Day 28, a worker should be able to register, create a profile,
+browse jobs, and apply. An employer should be able to register, post a job, and view applicants.
+Sprint 1: Core Infrastructure (Day 1-7)
+Week 1: Core Infrastructure
+Day 1 (Monday) - Sprint 1 Kickoff & Auth System
+All Team: Sprint 1 kickoff meeting (30 min). Review user stories, assign tasks, clarify acceptance
+criteria.
+Backend Dev 1: Implement user registration API: POST /api/v1/auth/register. Accept phone number,
+validate format (+234 format), create user record with status "pending_verification". Estimated: 4
+hours.
+Backend Dev 1: Implement OTP generation and SMS delivery via Africa's Talking. Store OTP hash (not
+plaintext) with 5-minute expiry. POST /api/v1/auth/send-otp. Estimated: 4 hours.
+Backend Dev 2: Set up PostgreSQL with all core tables: users, worker_profiles, employer_profiles.
+Apply proper indexes. Estimated: 6 hours.
+Mobile Dev: Build splash screen and phone number registration UI. Implement phone validation, terms
+checkbox. Estimated: 6 hours.
+Designer: Finalize all registration screen mockups (splash, phone input, OTP, user type selection,
+profile setup flow). Hand off to mobile dev.
+Product Manager: Monitor sprint board, unblock developers, answer questions on user stories.
+G o a l:  A u t h e n t i c a t i o n ,  u s e r  p r o f i l e s ,  d a t a b a s e .  D e l i v e r a b l e :  F u n c t i o n a l a u t h  s y s t e m  w i t h  v e r i f i e d  u s e r
+p r o f i l e s .
+
+--- PAGE 15 ---
+4. Phase 1: Foundation (Day 1 to Day 28)
+15
+Day 2 (Tuesday) - OTP Verification & User Types
+Backend Dev 1: Implement OTP verification API: POST /api/v1/auth/verify-otp. Verify hash, mark
+phone as verified, issue JWT access token and refresh token. Estimated: 5 hours.
+Backend Dev 1: Implement JWT middleware for authenticated routes. Token expiry: 1 hour access, 30
+days refresh. Estimated: 3 hours.
+Backend Dev 2: Implement user type selection endpoint and profile creation APIs. POST
+/api/v1/profiles/worker and POST /api/v1/profiles/employer. Estimated: 6 hours.
+Mobile Dev: Build OTP verification screen. Auto-advance input fields, resend timer (60s), error
+states. Integrate with verify-otp API. Estimated: 8 hours.
+Frontend Dev: Set up admin dashboard scaffold. Layout, sidebar navigation, routing. Estimated: 6
+hours.
+Day 3 (Wednesday) - Profile Setup Flow
+Backend Dev 1: Implement image upload endpoint. Generate pre-signed S3 URL, validate file type
+(jpg/png), max size 5MB. POST /api/v1/upload/avatar. Estimated: 4 hours.
+Backend Dev 2: Implement skills system: GET /api/v1/skills (list all), skills table with categories
+(construction, electrical, plumbing, etc.). Seed with 20+ common construction skills. Estimated: 5
+hours.
+Backend Dev 2: Implement location capture: accept lat/lng or address, geocode to coordinates, store
+in PostGIS. Estimated: 4 hours.
+Mobile Dev: Build user type selection screen (Worker / Employer / Equipment Owner). Build worker
+profile setup: name, photo, gender, age range. Estimated: 8 hours.
+Frontend Dev: Build admin user management page: list users, view profiles, suspend/ban. Estimated:
+6 hours.
+Day 4 (Thursday) - Skills & Location
+Backend Dev 1: Implement user_skills endpoints: POST to add skill with proficiency level, GET to
+retrieve user's skills. Estimated: 4 hours.
+Backend Dev 2: Implement profile update endpoints: PUT /api/v1/me for updating bio, location, rates,
+availability. Estimated: 4 hours.
+Mobile Dev: Build skills selection screen: category tabs, multi-select chips, search filter. Integrate with
+skills API. Estimated: 8 hours.
+Mobile Dev: Build location & rate screen: GPS location picker, LGA dropdown, travel distance slider,
+daily rate input. Estimated: 6 hours.
+Frontend Dev: Build admin skills management: add/edit skills, categories, sort order. Estimated: 5
+hours.
+Designer: Review mobile screens, provide feedback on Day 1-3 builds. Estimated: 3 hours.
+
+--- PAGE 16 ---
+4. Phase 1: Foundation (Day 1 to Day 28)
+16
+Day 5 (Friday) - Profile Completion & Testing
+Backend Dev 1: Implement GET /api/v1/me endpoint returning complete user profile with skills, stats,
+verification status. Estimated: 3 hours.
+Backend Dev 2: Write unit tests for all auth APIs (register, OTP, verify, refresh). Minimum 80%
+coverage on auth module. Estimated: 6 hours.
+Mobile Dev: Complete profile flow integration. Test full registration: splash > phone > OTP > type >
+profile > skills > location > dashboard. Estimated: 8 hours.
+Frontend Dev: Connect admin dashboard to backend APIs. Test user listing, search, actions.
+Estimated: 6 hours.
+QA (Anyone): Test registration flow on Android device. Document bugs in issue tracker. Estimated: 3
+hours.
+Day 6-7 (Weekend) - Sprint 1 Wrap
+Backend Team: Fix bugs from Friday testing. Optimize database queries. Add missing indexes.
+Estimated: 6 hours each.
+Mobile Dev: Polish UI animations (page transitions 300ms, button press scale). Handle edge cases
+(no internet, invalid inputs). Estimated: 8 hours.
+All: Sprint 1 retrospective (Monday morning Day 8). What worked, what didn't, action items for Sprint
+2.
+Week 2: Job Core System (Day 8-14)
+Sprint 2: Job Core (Day 8-14)
+Day 8 (Monday) - Sprint 2 Kickoff & Job Schema
+All: Sprint 2 kickoff. Review job system user stories. Demo Sprint 1 progress.
+Backend Dev 1: Implement jobs table and CRUD API. POST /api/v1/jobs (create), GET /api/v1/jobs/:id
+(detail), PUT /api/v1/jobs/:id (update), DELETE /api/v1/jobs/:id (soft delete). Estimated: 6 hours.
+Backend Dev 2: Implement job validation: required fields (title, description, location, skills, pay, start
+date), skill IDs must exist, location must be valid coordinates. Estimated: 4 hours.
+Backend Dev 2: Implement job status state machine: draft > published > filled > in_progress >
+completed > cancelled. Estimated: 4 hours.
+Mobile Dev: Build employer job posting flow: job details (title, skills, workers needed), location
+picker, pay rate, schedule. Step-by-step wizard (4 steps). Estimated: 8 hours.
+G o a l:  J o b  p o s t i n g ,  d i s c o v e r y ,  a n d  m a t c h i n g .  D e l i v e r a b l e :  E n d - t o - e n d  j o b  p o s t i n g  a n d  a p p l i c a t i o n  f l o w .
+
+--- PAGE 17 ---
+4. Phase 1: Foundation (Day 1 to Day 28)
+17
+Day 9 (Tuesday) - Job Feed & Discovery
+Backend Dev 1: Implement job feed API: GET /api/v1/jobs with query params (lat, lng, radius, skills,
+min_rate, max_rate, sort). Use PostGIS for geolocation filtering. Estimated: 6 hours.
+Backend Dev 1: Implement pagination and cursor-based infinite scroll support. Estimated: 3 hours.
+Backend Dev 2: Implement job search with PostgreSQL full-text search on title and description.
+Estimated: 4 hours.
+Mobile Dev: Build worker job feed screen: list view with job cards, pull-to-refresh, infinite scroll.
+Display: title, employer name, distance, pay rate, urgency badge. Estimated: 8 hours.
+Mobile Dev: Build filter/sort bottom sheet: by skill, distance, pay range, date posted. Estimated: 5
+hours.
+Day 10 (Wednesday) - Job Detail & Apply
+Backend Dev 1: Implement job application API: POST /api/v1/jobs/:id/apply. Create application record,
+increment application_count on job, send notification to employer. Estimated: 4 hours.
+Backend Dev 1: Implement application status tracking: pending > viewed > shortlisted > rejected >
+hired. GET /api/v1/jobs/:id/applicants for employers. Estimated: 5 hours.
+Backend Dev 2: Implement push notification service using Firebase. Send notification on new
+application, application status change. Estimated: 5 hours.
+Mobile Dev: Build job detail screen: map preview, employer info, job details, requirements, one-tap
+apply button. Estimated: 8 hours.
+Mobile Dev: Build application confirmation screen with success animation. Estimated: 3 hours.
+Day 11 (Thursday) - Employer Applicant View
+Backend Dev 1: Implement applicant listing with filters: by verification status, rating, distance, skill
+match. Include worker profile summary in response. Estimated: 5 hours.
+Backend Dev 2: Implement basic matching algorithm v1: score applicants by distance (40%) + skill
+match (30%) + rating (20%) + verification (10%). Return sorted by match_score. Estimated: 6 hours.
+Mobile Dev: Build employer applicant review screen: worker cards with photo, rating, verification
+badge, distance, skills, proposed rate, match score. Filter chips at top. Estimated: 8 hours.
+Frontend Dev: Build admin job management: list all jobs, filter by status, view details, moderate.
+Estimated: 6 hours.
+
+--- PAGE 18 ---
+4. Phase 1: Foundation (Day 1 to Day 28)
+18
+Day 12 (Friday) - Hire Flow & Notifications
+Backend Dev 1: Implement hire endpoint: POST /api/v1/jobs/:id/hire. Creates job_match record,
+updates job status to "filled", sends notifications to hired worker and rejected applicants. Estimated:
+6 hours.
+Backend Dev 2: Implement notification system: notifications table, in-app notification list, mark as
+read. GET /api/v1/notifications. Estimated: 5 hours.
+Mobile Dev: Build "My Jobs" screen for workers: pending applications, hired jobs, completed jobs.
+Status badges and quick actions. Estimated: 8 hours.
+Mobile Dev: Build notifications screen: grouped by date, unread indicator, tap to navigate to relevant
+screen. Estimated: 5 hours.
+QA: End-to-end test: employer posts job > worker applies > employer views applicants > employer
+hires. Document any issues. Estimated: 4 hours.
+Day 13-14 (Weekend) - Polish & Bug Fixes
+All Devs: Fix bugs found in Friday testing. Polish UI. Improve loading states and error handling.
+Estimated: 8 hours each.
+Backend: Add API rate limiting, input sanitization, additional security headers. Estimated: 4 hours.
+All: Sprint 2 retrospective Monday morning (Day 15).
+Week 3: Matching & Communication (Day 15-21)
+Sprint 3: Matching & Communication (Day 15-21)
+Day 15 (Monday) - Sprint 3 Kickoff & Matching v2
+All: Sprint 3 kickoff. Demo job system progress.
+Backend Dev 1: Implement matching algorithm v2: weighted scoring based on distance (40 pts), skill
+match (30 pts), rating (20 pts), verification (10 pts). Store score in job_applications.match_score.
+Estimated: 6 hours.
+Backend Dev 1: Implement recommended jobs endpoint: GET /api/v1/jobs/recommended. Uses
+worker profile (skills, location) to find best matches. Return top 10. Estimated: 5 hours.
+Backend Dev 2: Set up real-time infrastructure: Socket.io server, Redis adapter for multi-server
+support, authentication middleware for socket connections. Estimated: 6 hours.
+Mobile Dev: Add "Recommended for You" section to worker home dashboard. Display match score
+badge on job cards. Estimated: 6 hours.
+G o a l:  S m a r t  m a t c h i n g ,  i n - a p p  c h a t .  D e l i v e r a b l e :  C o m p l e t e  h i r i n g  w o r k f l o w  w i t h  c o m m u n i c a t i o n .
+
+--- PAGE 19 ---
+4. Phase 1: Foundation (Day 1 to Day 28)
+19
+Day 16 (Tuesday) - In-App Chat Architecture
+Backend Dev 2: Implement conversation model: conversations table (user_1_id, user_2_id, job_id,
+last_message_at, unread counts). Unique constraint on user pair + job. Estimated: 4 hours.
+Backend Dev 2: Implement message model: messages table (conversation_id, sender_id, content,
+type, read_at, created_at). Support text, image, system message types. Estimated: 4 hours.
+Backend Dev 2: Implement socket events: join_conversation, send_message, typing_indicator,
+message_read. Emit new_message to relevant users. Estimated: 6 hours.
+Backend Dev 1: Implement REST endpoints for chat: GET /api/v1/conversations, GET
+/api/v1/conversations/:id/messages, POST /api/v1/conversations/:id/messages. Estimated: 4 hours.
+Mobile Dev: Build chat list screen: conversations sorted by last message, unread badge, avatar,
+preview text, timestamp. Estimated: 7 hours.
+Day 17 (Wednesday) - Chat Interface
+Backend Dev 1: Implement chat-initiation logic: auto-create conversation when employer hires worker,
+or when either party starts a chat from profile. Estimated: 4 hours.
+Backend Dev 2: Implement image sharing in chat: upload to S3, store URL in message. Max 5MB,
+compress on client. Estimated: 4 hours.
+Mobile Dev: Build chat room screen: message bubbles (sent/right, received/left), timestamps
+grouped by day, read receipts, text input with send button, image attachment. Estimated: 10 hours.
+Mobile Dev: Integrate Socket.io client. Connect on app open, join conversation rooms, handle
+incoming messages in real-time. Estimated: 6 hours.
+Day 18 (Thursday) - Job Confirmation Flow
+Backend Dev 1: Implement job confirmation: worker accepts/rejects hire offer. PUT
+/api/v1/matches/:id/respond. If accepted, status becomes "confirmed", create calendar entry.
+Estimated: 5 hours.
+Backend Dev 1: Implement job state machine transitions: confirmed > in_progress (on start date),
+handle edge cases (worker no-show, employer cancellation). Estimated: 4 hours.
+Backend Dev 2: Implement worker availability system: is_available flag, available_from date,
+availability calendar. Update profile endpoints. Estimated: 4 hours.
+Mobile Dev: Build job offer response screen: accept/decline buttons, job summary, calendar view of
+commitment. Estimated: 6 hours.
+Mobile Dev: Build worker availability toggle in profile settings. Estimated: 3 hours.
+
+--- PAGE 20 ---
+4. Phase 1: Foundation (Day 1 to Day 28)
+20
+Day 19 (Friday) - Integration Testing
+Backend: Write integration tests for matching algorithm, chat flow, job confirmation. Estimated: 8
+hours each.
+Mobile Dev: Test full chat flow: two devices messaging, real-time delivery, offline message queue,
+image sharing. Estimated: 6 hours.
+QA: End-to-end test: post job > apply > hire > accept > chat. Test edge cases: decline offer, cancel
+job, employer withdraws offer. Estimated: 6 hours.
+Frontend Dev: Build admin conversation monitoring (read-only): view chat history for support
+purposes. Estimated: 5 hours.
+Day 20-21 (Weekend) - Polish & Day 21 Buffer
+All Devs: Fix all critical and high-priority bugs. Estimated: 8 hours each.
+Mobile Dev: Offline support: cache job listings, queue actions (apply, message) for sync when online
+returns. Estimated: 6 hours.
+Product Manager: Prepare beta test plan for Week 9. Identify test users, define test scenarios, create
+feedback form.
+All: Sprint 3 retrospective Monday (Day 22).
+Week 4: Integration & Testing (Day 22-28)
+Sprint 4: Buffer Week (Day 22-28)
+Day 22 (Monday) - Code Review & Refactoring
+All: Sprint 4 kickoff. Full team code review session: review critical paths (auth, job posting, matching,
+chat). Estimated: 3 hours.
+Backend: Refactor: extract common logic to services, improve error handling, add request validation
+middleware to all routes. Estimated: 8 hours each.
+Backend: Security audit: check for SQL injection, XSS, insecure direct object references. Fix all
+findings. Estimated: 4 hours.
+Mobile Dev: Refactor: extract reusable components, improve state management, optimize renders.
+Estimated: 8 hours.
+G o a l:  F i x  b u g s ,  i n t e g r a t e  c o m p o n e n t s ,  p r e p a r e  f o r  P h a s e  2 .  D e l i v e r a b l e :  S t a b l e  f o u n d a t i o n  r e a d y  f o r
+p a y m e n t  i n t e g r a t i o n .
+
+--- PAGE 21 ---
+4. Phase 1: Foundation (Day 1 to Day 28)
+21
+Day 23 (Tuesday) - Performance Optimization
+Backend: Add Redis caching for: job feed (5 min TTL), worker profiles, skills list. Implement cache
+invalidation on updates. Estimated: 6 hours.
+Backend: Database query optimization: EXPLAIN ANALYZE on slow queries, add missing indexes,
+optimize N+1 queries. Estimated: 6 hours.
+Backend: Implement API response compression (gzip), add response caching headers for static
+data. Estimated: 3 hours.
+Mobile Dev: Optimize images: implement lazy loading, use WebP format, cache images locally.
+Estimated: 5 hours.
+Frontend Dev: Performance audit on admin dashboard. Optimize bundle size, implement code
+splitting. Estimated: 5 hours.
+Day 24 (Wednesday) - API Documentation & Testing
+Backend: Complete API documentation using Swagger/OpenAPI. Document all endpoints,
+request/response schemas, error codes. Estimated: 6 hours.
+Backend: Achieve minimum 70% test coverage across all modules. Write missing unit and integration
+tests. Estimated: 8 hours.
+QA: Comprehensive regression testing: test all user flows end-to-end on Android. File detailed bug
+reports. Estimated: 8 hours.
+Product Manager: Review all screens against wireframes. Flag any UX deviations. Estimated: 4
+hours.
+Day 25 (Thursday) - Bug Fixes & Polish
+All Devs: Fix all P0 and P1 bugs identified in Wednesday testing. Estimated: 8 hours each.
+Mobile Dev: Add loading skeletons, empty states, error retry screens across all pages. Estimated: 5
+hours.
+Mobile Dev: Implement deep linking: push notifications navigate to correct screen. Estimated: 4
+hours.
+Designer: Final UI polish pass: spacing, colors, typography alignment with design system. Estimated:
+5 hours.
+
+--- PAGE 22 ---
+4. Phase 1: Foundation (Day 1 to Day 28)
+22
+Day 26 (Friday) - Staging Deployment
+CTO: Deploy full backend to staging environment. Verify all services healthy: API, database, Redis,
+S3, Firebase. Estimated: 4 hours.
+CTO: Configure production-like environment variables. Set up SSL certificates. Estimated: 2 hours.
+CTO: Set up log aggregation and monitoring dashboards. Configure alerts for errors and downtime.
+Estimated: 3 hours.
+Mobile Dev: Build staging APK for internal testing. Distribute via Firebase App Distribution. Estimated:
+3 hours.
+QA: Smoke test on staging environment. Verify all critical paths work in production-like environment.
+Estimated: 4 hours.
+Day 27-28 (Weekend) - Phase 1 Closeout
+CTO: Conduct architecture review. Document technical decisions, known limitations, technical debt.
+Estimated: 4 hours.
+Product Manager: Verify all Phase 1 user stories are complete or explicitly deferred. Update product
+roadmap. Estimated: 4 hours.
+Operations Lead: Recruit 10 beta workers and 3 beta employers for Week 9. Conduct pre-screening
+interviews. Estimated: 6 hours.
+All: Phase 1 retrospective. Celebrate milestones, identify process improvements for Phase 2.
+Phase 1 Deliverables Checklist
+User registration with phone OTP
+Worker and employer profile creation
+Skills selection and location capture
+Job posting (employer) and job discovery (worker)
+One-tap job application
+Applicant review with match scoring
+In-app real-time chat
+Job offer acceptance/rejection flow
+Admin dashboard for user and job management
+API documentation and 70%+ test coverage
+
+--- PAGE 23 ---
+5. Phase 2: Trust & Payments (Day 29 to Day 56)
+23
+5. Phase 2: Trust & Payments (Day 29 to Day 56)
+Phase 2 transforms BuildConnect from a job board into a trusted marketplace. We add ID
+verification, escrow payments, ratings/reviews, and dispute handling. This is the trust layer that
+differentiates BuildConnect from competitors.
+Sprint 5: Verification System (Day 29-35)
+Week 5: Verification System (Day 29-35)
+Day 29 (Monday) - Sprint 5 Kickoff & ID Upload
+All: Sprint 5 kickoff. Review verification system requirements.
+Backend Dev 1: Implement verifications table: user_id, type
+(nin/passport/drivers_license/voters_card), document_number, document images (front, back,
+selfie), status, submitted_at, reviewed_at. Estimated: 5 hours.
+Backend Dev 1: Implement document upload endpoint: accept 3 images per verification, validate
+(jpg/png, max 5MB each), store in S3 with user ID prefix. Estimated: 4 hours.
+Backend Dev 2: Implement guarantor system: guarantors table (worker_id, full_name, phone, email,
+relationship, occupation, address, is_verified). Estimated: 4 hours.
+Mobile Dev: Build verification center screen: checklist of verification steps (phone, ID document,
+guarantor, skill test), progress indicator. Estimated: 6 hours.
+Day 30 (Tuesday) - ID Capture & Review
+Backend Dev 1: Implement admin verification review API: GET pending verifications, PUT
+approve/reject with notes, auto-update user verification_status on approval. Estimated: 5 hours.
+Backend Dev 2: Implement verification status webhook: on approval, update worker profile
+verification_status, trigger notification to user, add verified badge to profile. Estimated: 4 hours.
+Mobile Dev: Build ID document capture flow: camera integration for front, back, and selfie with
+document. Overlay guides for proper framing. Estimated: 8 hours.
+Frontend Dev: Build admin verification review panel: view submitted documents, approve/reject with
+reason, batch actions. Estimated: 6 hours.
+G o a l:  B u i l d  t r u s t  t h r o u g h  v e r i f i c a t i o n .  D e l i v e r a b l e :  V e r i f i e d  u s e r  p r o f i l e s  w i t h  r a t i n g s .
+
+--- PAGE 24 ---
+5. Phase 2: Trust & Payments (Day 29 to Day 56)
+24
+Day 31 (Wednesday) - Rating System
+Backend Dev 1: Implement reviews table: match_id, reviewer_id, reviewee_id, rating (1-5), title,
+comment, category ratings (punctuality, quality, communication), would_recommend. Estimated: 4
+hours.
+Backend Dev 1: Implement rating aggregation: on new review, recalculate user's rating_average and
+rating_count. Handle review updates. Estimated: 4 hours.
+Backend Dev 2: Implement review validation: only users in completed match can review, one review
+per direction per match, minimum 10 characters for comment. Estimated: 3 hours.
+Mobile Dev: Build review submission screen: star rating picker, category sliders, comment textarea,
+would_recommend toggle. Estimated: 6 hours.
+Mobile Dev: Build review display on profile: average rating, rating distribution, recent reviews with
+reviewer name and comment. Estimated: 5 hours.
+Day 32 (Thursday) - Employer Ratings & Report System
+Backend Dev 2: Implement employer rating display: same review system but shown on employer
+profile. Separate average ratings for payment speed, communication, work environment. Estimated:
+4 hours.
+Backend Dev 2: Implement report user system: reports table (reporter_id, reported_id, reason,
+description, status, related_job_id). Admin review workflow. Estimated: 5 hours.
+Mobile Dev: Add "Rate Employer" prompt after job completion: push notification + in-app modal.
+Estimated: 4 hours.
+Mobile Dev: Add "Report User" option on profile and chat: reason selection + description. Estimated:
+4 hours.
+Frontend Dev: Build admin report management: view reports, take action (warn/suspend/ban), add
+admin notes. Estimated: 5 hours.
+Day 33 (Friday) - Verification Badge & Trust UI
+Backend: Add verification badge indicator to all profile responses. Include verification_status in job
+applicant listings. Estimated: 3 hours each.
+Mobile Dev: Add verification badges throughout app: profile photo badge, applicant card badge,
+search filter "Verified only". Estimated: 6 hours.
+Mobile Dev: Build trust indicators on job cards: employer verification badge, employer rating,
+payment verified badge. Estimated: 4 hours.
+QA: Test full verification flow: upload > admin approve > badge appears > review submission >
+rating updates. Estimated: 4 hours.
+
+--- PAGE 25 ---
+5. Phase 2: Trust & Payments (Day 29 to Day 56)
+25
+Day 34-35 (Weekend) - Wrap & Buffer
+All Devs: Fix bugs, add edge case handling. Estimated: 6 hours each.
+Operations Lead: Manually verify first 10 beta worker IDs (in absence of automated verification
+partner). Estimated: 4 hours.
+All: Sprint 5 retrospective Monday (Day 36).
+Sprint 6: Payments Foundation (Day 36-42)
+Week 6: Payments Foundation (Day 36-42)
+Day 36 (Monday) - Sprint 6 Kickoff & Wallet System
+All: Sprint 6 kickoff. Review payment flow user stories. Confirm Paystack account is approved.
+Backend Dev 1: Implement wallets table: user_id, balance (in kobo), escrow_balance,
+pending_balance, total_earned, total_spent. Row-level locking for concurrency. Estimated: 5 hours.
+Backend Dev 1: Implement transactions table: all payment records with type (deposit, withdrawal,
+escrow_deposit, escrow_release, fee, refund), status, provider metadata. Estimated: 5 hours.
+Backend Dev 2: Implement wallet operations service: credit, debit, hold (escrow), release, refund. All
+operations must be atomic (database transactions). Estimated: 6 hours.
+Mobile Dev: Build wallet screen: total balance, escrow breakdown, withdraw button, transaction
+history list. Estimated: 6 hours.
+Day 37 (Tuesday) - Paystack Integration
+Backend Dev 1: Integrate Paystack: initialize payment, verify payment callback, handle webhooks
+(charge.success, charge.failed, transfer.success, transfer.failed). Estimated: 8 hours.
+Backend Dev 1: Implement employer deposit flow: employer adds card/bank, initiates escrow deposit
+for job amount + platform fee. Store payment method for future use. Estimated: 6 hours.
+Backend Dev 2: Implement bank accounts table: store user's bank details (account_name,
+account_number, bank_name, bank_code) for payouts. Validate via Paystack. Estimated: 4 hours.
+Mobile Dev: Build payment method setup: card input form (secure, no card data stored locally), bank
+transfer option, save for future toggle. Estimated: 7 hours.
+G o a l:  B a s i c  p a y m e n t  f l o w  a n d  e s c r o w .  D e l i v e r a b l e :  W o r k i n g  p a y m e n t  e s c r o w  s y s t e m .
+
+--- PAGE 26 ---
+5. Phase 2: Trust & Payments (Day 29 to Day 56)
+26
+Day 38 (Wednesday) - Escrow Flow
+Backend Dev 1: Implement escrow deposit: on employer hire confirmation, charge employer's
+payment method, credit escrow_balance on platform, mark payment as secured. Estimated: 6 hours.
+Backend Dev 1: Implement escrow release flow: on job completion (both parties confirm), release
+escrow to worker's wallet (minus platform fee), transfer to worker's bank account via Paystack
+transfer. Estimated: 7 hours.
+Backend Dev 2: Implement platform fee calculation: 7% standard, 10% for jobs 4-10, 5% for
+enterprise (50+ jobs/month). First 3 jobs free promotion. Estimated: 5 hours.
+Mobile Dev: Build escrow confirmation screen for worker: "Payment secured: N[amount] is held in
+escrow. You will be paid on job completion." Estimated: 4 hours.
+Day 39 (Thursday) - Payouts & Transaction History
+Backend Dev 1: Implement worker payout: worker requests withdrawal, validate minimum balance
+(N1,000), initiate Paystack transfer to saved bank account, track transfer status via webhook.
+Estimated: 6 hours.
+Backend Dev 2: Implement transaction history API: GET /api/v1/wallet/transactions with pagination,
+filtering by type and date range. Include reference codes for reconciliation. Estimated: 4 hours.
+Backend Dev 2: Implement receipt generation: PDF receipt for each completed transaction. Store in
+S3, make available for download. Estimated: 5 hours.
+Mobile Dev: Build transaction detail screen: amount, type, status, reference code, date, downloadable
+receipt. Estimated: 5 hours.
+Mobile Dev: Build withdrawal flow: amount input, bank account selection, confirmation with fee
+breakdown, success screen. Estimated: 5 hours.
+Day 40 (Friday) - Payment Testing & Security
+Backend: Implement idempotency keys for all payment operations to prevent double-charging. Add
+comprehensive payment audit logging. Estimated: 6 hours each.
+Backend: Test full payment flow with Paystack test environment: deposit > escrow hold > release >
+payout. Verify all webhook handlers. Estimated: 4 hours each.
+Mobile Dev: Test payment flows on device: add card, deposit, view escrow confirmation, request
+withdrawal. Estimated: 6 hours.
+QA: Security testing on payment endpoints: SQL injection attempts, unauthorized access to wallet
+data, race condition testing on concurrent transactions. Estimated: 4 hours.
+
+--- PAGE 27 ---
+5. Phase 2: Trust & Payments (Day 29 to Day 56)
+27
+Day 41-42 (Weekend) - Wrap & Buffer
+All Devs: Fix payment bugs. Add retry logic for failed transfers. Estimated: 6 hours each.
+Backend: Implement daily transaction reconciliation job: compare internal records with Paystack
+settlement data. Alert on discrepancies. Estimated: 4 hours.
+All: Sprint 6 retrospective Monday (Day 43).
+Week 7: Completion & Disputes (Day 43-49)
+Sprint 7: Completion & Disputes (Day 43-49)
+Day 43 (Monday) - Sprint 7 Kickoff & Job Completion
+All: Sprint 7 kickoff. Review completion and dispute requirements.
+Backend Dev 1: Implement job completion flow: employer marks complete > worker confirms >
+payment released. Handle worker confirmation timeout (auto-release after 48 hours). Estimated: 6
+hours.
+Backend Dev 1: Implement completion verification: require both parties to confirm. If discrepancy, flag
+for review. Store completion notes and timestamp. Estimated: 4 hours.
+Backend Dev 2: Implement daily check-in system: check_ins table, worker checks in via GPS,
+employer confirms. Track days completed. Estimated: 6 hours.
+Mobile Dev: Build job completion screens: employer "Mark Complete" button, worker confirmation
+modal with payment summary. Estimated: 7 hours.
+Day 44 (Tuesday) - GPS Check-in
+Backend Dev 2: Implement GPS check-in validation: verify worker location is within 500m of job
+location. Allow photo upload as proof of attendance. Estimated: 5 hours.
+Backend Dev 2: Implement check-in reminders: push notification + SMS at job start time if worker
+hasn't checked in. Estimated: 3 hours.
+Mobile Dev: Build check-in flow: GPS capture, photo upload, notes. Confirmation screen showing
+check-in details. Estimated: 6 hours.
+Mobile Dev: Add check-in history to active job screen: timeline of daily check-ins, progress bar for
+job completion. Estimated: 5 hours.
+G o a l:  J o b  c o m p l e t i o n  f l o w ,  d i s p u t e  h a n d l i n g .  D e l i v e r a b l e :  C o m p l e t e  M V P  w i t h  d i s p u t e  r e s o l u t i o n .
+
+--- PAGE 28 ---
+5. Phase 2: Trust & Payments (Day 29 to Day 56)
+28
+Day 45 (Wednesday) - Dispute System
+Backend Dev 1: Implement dispute schema: disputes table (match_id, raised_by, reason, description,
+status, resolution, refund_amount). Status: open > under_review > resolved > closed. Estimated: 5
+hours.
+Backend Dev 1: Implement dispute business rules: freeze escrow on dispute, hold payment until
+resolved, auto-escalate after 7 days. Estimated: 4 hours.
+Backend Dev 2: Implement admin dispute resolution API: view disputes, update status, process
+refund/partial payment, add resolution notes. Estimated: 5 hours.
+Mobile Dev: Build dispute raising flow: reason selection (non-payment, incomplete work, no-show,
+other), description textarea, evidence upload. Estimated: 5 hours.
+Frontend Dev: Build admin dispute resolution panel: list disputes, view details, process resolution
+actions, refund handling. Estimated: 6 hours.
+Day 46 (Thursday) - SMS Fallback & USSD Prep
+Backend Dev 2: Implement SMS job alerts: daily SMS to subscribed workers with nearby job listings.
+Template: "[BuildConnect] 3 new Mason jobs near Lekki. Reply VIEW to see details." Estimated: 5
+hours.
+Backend Dev 2: Set up Africa's Talking USSD sandbox. Design USSD flow: *347*BC# > menu > job
+alerts > registration help. Estimated: 4 hours.
+Mobile Dev: Add SMS opt-in during registration: toggle for job alert SMS, can be changed in settings.
+Estimated: 3 hours.
+Operations Lead: Draft SMS templates in English, Pidgin, and Yoruba for maximum reach. Estimated:
+3 hours.
+Day 47 (Friday) - Performance & Security Audit
+Backend: Comprehensive security audit: penetration test payment endpoints, verify escrow can't be
+bypassed, test dispute resolution permissions. Estimated: 6 hours each.
+Backend: Load testing: simulate 100 concurrent users, verify database connection pooling, API
+response times under 500ms for critical paths. Estimated: 4 hours each.
+Mobile Dev: Performance optimization: reduce APK size, optimize image loading, minimize re-
+renders. Target: app launch under 3 seconds. Estimated: 6 hours.
+QA: Regression test all flows: registration > profile > post job > apply > hire > check-in > complete >
+payment > review > dispute. Estimated: 6 hours.
+
+--- PAGE 29 ---
+5. Phase 2: Trust & Payments (Day 29 to Day 56)
+29
+Day 48-49 (Weekend) - MVP Freeze Prep
+All Devs: Fix all P0 and P1 bugs. Code freeze for core features by end of Day 49. Estimated: 8 hours
+each.
+CTO: Tag stable release (v0.9.0). Create release notes. Prepare production deployment plan.
+Estimated: 4 hours.
+All: Sprint 7 retrospective Monday (Day 50).
+Week 8: Optimization (Day 50-56)
+Sprint 8: Optimization & Polish (Day 50-56)
+Day 50 (Monday) - App Store Preparation
+All: Sprint 8 kickoff. Final push before beta.
+Mobile Dev: Generate app icons (all required sizes), splash screens, feature graphic for Google Play.
+Estimated: 4 hours.
+Mobile Dev: Prepare app store listing: app title (30 chars), short description (80 chars), full
+description (4000 chars), keywords, screenshots (phone + tablet). Estimated: 4 hours.
+Mobile Dev: Build production release variant. Enable ProGuard/R8 for code obfuscation. Estimated: 3
+hours.
+Designer: Create 5 high-quality app screenshots showing key flows. Add device frames and
+annotations. Estimated: 5 hours.
+Day 51 (Tuesday) - Production Deployment
+CTO: Deploy backend to production environment. Verify: SSL, database backups, Redis failover, S3
+buckets, monitoring alerts. Estimated: 6 hours.
+CTO: Configure production Paystack webhooks with production URL. Switch from test to live API
+keys. Estimated: 2 hours.
+CTO: Set up database automated backups: daily full backup, point-in-time recovery enabled. Test
+restore procedure. Estimated: 3 hours.
+Backend: Enable production logging and monitoring. Set up error alerting (PagerDuty or OpsGenie).
+Estimated: 3 hours each.
+G o a l:  A p p  p o l i s h ,  p r o d u c t i o n  r e a d i n e s s .  D e l i v e r a b l e :  M V P  r e a d y  f o r  b e t a  l a u n c h .
+
+--- PAGE 30 ---
+5. Phase 2: Trust & Payments (Day 29 to Day 56)
+30
+Day 52 (Wednesday) - Analytics & Crash Reporting
+Backend Dev 1: Implement analytics events tracking: user_registration, job_posted, application_sent,
+hire_confirmed, payment_processed, review_submitted. Store in analytics database. Estimated: 5
+hours.
+Backend Dev 1: Build admin analytics dashboard API: daily/weekly metrics endpoints for registrations,
+jobs, applications, completion rates, revenue. Estimated: 5 hours.
+Mobile Dev: Integrate Firebase Crashlytics for crash reporting. Add custom crash breadcrumbs for
+key user actions. Estimated: 3 hours.
+Frontend Dev: Build admin analytics dashboard: charts for registrations (worker/employer), jobs
+posted, completion rate, revenue, active users. Date range picker. Estimated: 8 hours.
+Day 53 (Thursday) - Admin Tools
+Backend Dev 2: Implement support tickets system: support_tickets table, categories (general,
+payment, verification, dispute, technical), priority levels, assignment. Estimated: 5 hours.
+Backend Dev 2: Implement admin audit logging: track all admin actions (user bans, payment
+overrides, dispute resolutions) with before/after values. Estimated: 4 hours.
+Frontend Dev: Build admin support ticket panel: view tickets, assign to team member, update status,
+add internal notes, respond to user. Estimated: 7 hours.
+Frontend Dev: Build admin content management: manage skills list, LGAs, categories.
+Add/edit/deactivate. Estimated: 4 hours.
+Day 54 (Friday) - Final QA & Documentation
+QA: Full regression test on production environment. Test on 3 different Android devices (low, mid,
+high-end). Document all findings. Estimated: 8 hours.
+Backend: Generate API documentation (Swagger UI). Ensure all endpoints documented with
+examples. Estimated: 3 hours.
+CTO: Write deployment runbook: step-by-step production deployment, rollback procedures, incident
+response contacts. Estimated: 3 hours.
+Product Manager: Write user guide for beta testers: how to register, post jobs, apply, get verified.
+Simple language, screenshots. Estimated: 4 hours.
+
+--- PAGE 31 ---
+5. Phase 2: Trust & Payments (Day 29 to Day 56)
+31
+Day 55-56 (Weekend) - Final Polish & Beta Prep
+All Devs: Fix final bugs. Estimated: 6 hours each.
+Mobile Dev: Upload APK to Google Play Console internal testing track. Invite core team. Estimated: 2
+hours.
+Operations Lead: Confirm 20 beta workers and 5 beta employers. Schedule onboarding sessions for
+Week 9. Estimated: 4 hours.
+All: Phase 2 retrospective. Celebrate: MVP is built!
+
+--- PAGE 32 ---
+6. Phase 3: Beta & Launch (Day 57 to Day 90)
+32
+6. Phase 3: Beta & Launch (Day 57 to Day 90)
+The final phase is about real users, real feedback, and real traction. We onboard beta users, gather
+feedback, fix issues, optimize based on data, and execute a public launch campaign.
+Week 9: Beta Testing (Day 57-63)
+Sprint 9: Beta Testing (Day 57-63)
+Day 57 (Monday) - Beta Kickoff & Onboarding
+All: Beta launch meeting. Review beta goals, feedback process, success criteria.
+Operations Lead: Onboard first batch of 10 workers: help install app, register, complete profile,
+verify ID. Conduct in-person at construction sites. Estimated: 8 hours.
+Operations Lead: Onboard 3 beta employers: register, post first job, explain escrow process.
+Estimated: 4 hours.
+Product Manager: Create feedback form (Google Forms or Typeform): app usability, feature
+requests, bugs, NPS score. Share with all beta users. Estimated: 2 hours.
+Backend: Enable detailed analytics tracking for beta period. Create beta user segment. Estimated: 2
+hours each.
+Day 58 (Tuesday) - Monitor & Support
+Operations Lead: Daily check-ins with beta workers: any issues? Jobs visible? Apply working? Collect
+verbal feedback. Estimated: 6 hours.
+Operations Lead: Follow up with employers: applicants coming in? Any questions about hiring
+process? Estimated: 3 hours.
+Backend: Monitor error logs and crash reports in real-time. Fix any critical issues immediately.
+Estimated: 4 hours.
+Product Manager: Review analytics: registrations, profile completion rate, jobs posted, applications
+sent. Identify drop-off points. Estimated: 3 hours.
+G o a l:  V a l i d a t e  w i t h  r e a l u s e r s .  2 0  b e t a  w o r k e r s ,  5  b e t a  e m p l o y e r s .  D a i l y  f e e d b a c k  l o o p s .
+
+--- PAGE 33 ---
+6. Phase 3: Beta & Launch (Day 57 to Day 90)
+33
+Day 59 (Wednesday) - First Matches
+Operations Lead: Facilitate first real matches: ensure employers review applicants, make hires,
+deposit to escrow. Estimated: 6 hours.
+Operations Lead: Guide workers through: accept job, check-in at site, understand payment will come
+after completion. Estimated: 4 hours.
+All Devs: Standby for hotfixes. Any payment or matching issues = fix immediately. Estimated: on-call.
+Product Manager: Document first-match experience: time from post to hire, any friction points.
+Estimated: 2 hours.
+Day 60 (Thursday) - Feedback & Iteration
+Product Manager: Compile all feedback from forms, interviews, analytics. Prioritize by frequency and
+impact. Estimated: 4 hours.
+All: Feedback review meeting (2 hours). Discuss top 10 issues, decide on fixes for this week vs.
+post-launch.
+Mobile Dev: Implement top 3 UX fixes based on feedback. Estimated: 6 hours.
+Backend: Fix any API issues reported. Estimated: 4 hours.
+Day 61 (Friday) - More Users & Polish
+Operations Lead: Onboard remaining 10 workers and 2 employers. Estimated: 6 hours.
+Operations Lead: Collect video testimonials from satisfied beta users: "Before BuildConnect I... Now
+I..." 30-60 seconds. Estimated: 3 hours.
+Mobile Dev: Push beta update with Week 9 fixes. Estimated: 3 hours.
+Product Manager: Measure Week 9 metrics vs. targets. Prepare report. Estimated: 2 hours.
+Day 62-63 (Weekend) - Beta Analysis
+Product Manager: Complete beta test report: metrics, feedback summary, top issues,
+recommendations. Estimated: 4 hours.
+All Devs: Plan Week 10 sprint based on beta findings. Estimated: 2 hours each.
+Operations Lead: Maintain daily WhatsApp group with beta users for quick feedback. Estimated: 1
+hour.
+
+--- PAGE 34 ---
+6. Phase 3: Beta & Launch (Day 57 to Day 90)
+34
+Week 10: Analytics & Optimization (Day 64-70)
+Sprint 10: Analytics & Quick Wins (Day 64-70)
+Day 64 (Monday) - Sprint 10 Kickoff & Funnel Analysis
+All: Sprint 10 kickoff. Review beta findings, prioritize quick wins.
+Backend: Implement conversion funnel tracking: registration > profile_complete > first_job_view >
+first_apply > first_hire > first_payment. Store daily cohort data. Estimated: 6 hours each.
+Backend: Build automated daily stats email: registrations, jobs, applications, matches, revenue. Send
+to team every morning. Estimated: 4 hours.
+Frontend Dev: Enhance analytics dashboard: add conversion funnel visualization, cohort retention
+charts. Estimated: 7 hours.
+Day 65 (Tuesday) - Onboarding Optimization
+Mobile Dev: Simplify registration based on beta feedback: reduce steps if possible, add progress
+indicator, add "why we need this" tooltips. Estimated: 6 hours.
+Mobile Dev: Add contextual help: floating help button on each screen, links to FAQ. Estimated: 4
+hours.
+Backend: Implement progressive profiling: don't require all fields upfront, collect over time.
+Estimated: 4 hours.
+Product Manager: Write FAQ document based on beta questions. Estimated: 3 hours.
+Day 66 (Wednesday) - Retention Features
+Backend: Implement push notification campaigns: "Good morning! 5 new jobs near you" at 7 AM
+daily. A/B test message copy. Estimated: 5 hours.
+Backend: Implement job recommendation engine v1: based on worker's skills, location, and past
+applications. Daily digest. Estimated: 6 hours.
+Mobile Dev: Add "Job Alerts" settings: choose skills, areas, min pay for alerts. Estimated: 4 hours.
+Operations Lead: Create worker WhatsApp community group for tips, success stories, platform
+updates. Estimated: 2 hours.
+G o a l:  I m p l e m e n t  b e t a  f e e d b a c k ,  o p t i m i z e  c o n v e r s i o n  f u n n e l s .  D e l i v e r a b l e :  I m p r o v e d  a p p  r e a d y  f o r
+s c a l e .
+
+--- PAGE 35 ---
+6. Phase 3: Beta & Launch (Day 57 to Day 90)
+35
+Day 67 (Thursday) - Referral System
+Backend Dev 1: Implement referral system: unique referral code per user, referrals table, track signup
+and first job completion. Estimated: 5 hours.
+Backend Dev 1: Implement referral rewards: N500 credit to referrer when referred worker completes
+first job. Add to wallet. Estimated: 4 hours.
+Mobile Dev: Build referral screen: share code via WhatsApp/SMS, track invites, pending/completed
+rewards. Estimated: 6 hours.
+Product Manager: Design referral promotional campaign: "Invite a friend, earn N500 when they
+complete their first job." Estimated: 2 hours.
+Day 68 (Friday) - Week 10 Deploy & Test
+All Devs: Deploy all Week 10 updates to production. Smoke test critical paths. Estimated: 4 hours
+each.
+QA: Regression test: registration, job posting, matching, payment, referral. Estimated: 6 hours.
+Product Manager: Compare metrics: before vs. after optimization changes. Document improvements.
+Estimated: 3 hours.
+Day 69-70 (Weekend) - Launch Prep Begins
+Founder: Finalize press list: TechCabal, Techpoint Africa, Pulse Nigeria, Guardian Tech. Draft press
+release. Estimated: 4 hours.
+Founder: Plan launch event: venue (construction site or co-working space), date, guest list, program.
+Estimated: 3 hours.
+Operations Lead: Recruit 5 field agents for launch week worker onboarding. Brief them on
+registration process. Estimated: 4 hours.
+Week 11: Launch Preparation (Day 71-77)
+Sprint 11: Launch Prep (Day 71-77)
+G o a l:  A p p  s t o r e  s u b m i s s i o n ,  m a r k e t i n g  a s s e t s ,  p a r t n e r s h i p  a g r e e m e n t s .  D e l i v e r a b l e :  R e a d y  f o r  p u b l i c
+l a u n c h .
+
+--- PAGE 36 ---
+6. Phase 3: Beta & Launch (Day 57 to Day 90)
+36
+Day 71 (Monday) - App Store Submission
+Mobile Dev: Complete Google Play Store listing: all screenshots, description, privacy policy link,
+content rating questionnaire. Estimated: 4 hours.
+Mobile Dev: Upload production APK to Google Play Console. Submit for review. Timeline: 1-3 days
+for approval. Estimated: 2 hours.
+Mobile Dev: Prepare iOS build (if budget allows): configure provisioning profiles, upload to App
+Store Connect. Estimated: 4 hours.
+Lawyer: Review app store legal requirements: terms of service, privacy policy compliance, content
+guidelines. Estimated: 3 hours.
+Day 72 (Tuesday) - Marketing Materials
+Designer: Create social media assets: Instagram posts (5), Twitter graphics (5), Facebook cover
+photo, LinkedIn banner. Consistent brand look. Estimated: 8 hours.
+Designer: Create launch flyer for print distribution at construction sites. Estimated: 3 hours.
+Product Manager: Write blog post: "Introducing BuildConnect: Transforming How Nigeria Builds." For
+Medium and company blog. Estimated: 4 hours.
+Operations Lead: Print 500 flyers, 20 banners for field agents. Estimated: 2 hours (coordination).
+Day 73 (Wednesday) - Landing Page & Social Media
+Frontend Dev: Launch landing page (buildconnect.ng): hero section, how it works, testimonials, app
+download links, early access signup. SEO optimized. Estimated: 8 hours.
+Frontend Dev: Set up Google Analytics 4 on landing page and web app. Estimated: 2 hours.
+Operations Lead: Activate social media accounts: post countdown content, behind-the-scenes,
+worker testimonials. 2 posts per platform. Estimated: 4 hours.
+Founder: Reach out to 3 construction industry influencers for launch partnership. Estimated: 2 hours.
+Day 74 (Thursday) - Partnerships
+Founder: Meet with 2 construction companies for partnership discussion: Cappa & D'Alberto, Julius
+Berger (or similar). Present platform, propose pilot program. Estimated: 6 hours.
+Founder: Meet with artisan associations: Masons Guild, Electricians Union. Propose partnership for
+worker verification and recruitment. Estimated: 4 hours.
+Lawyer: Draft partnership MOU template. Estimated: 3 hours.
+Operations Lead: Prepare partnership pitch deck (5 slides). Estimated: 3 hours.
+
+--- PAGE 37 ---
+6. Phase 3: Beta & Launch (Day 57 to Day 90)
+37
+Day 75 (Friday) - Press & Influencers
+Founder: Send press release to TechCabal, Techpoint Africa, Pulse Nigeria. Include beta metrics,
+founder story, high-res images. Estimated: 3 hours.
+Founder: Record demo video: 60-second walkthrough of app. Post on Twitter, Instagram, LinkedIn.
+Estimated: 3 hours.
+Operations Lead: Finalize launch event: confirm venue, catering, sound system, guest list (target: 50
+people). Estimated: 4 hours.
+Designer: Create event invitations (digital) and program of events. Estimated: 3 hours.
+Day 76-77 (Weekend) - Final Checks
+CTO: Production environment stress test. Verify auto-scaling, database connections, payment
+processing under load. Estimated: 4 hours.
+CTO: Verify database backup restore procedure works. Estimated: 2 hours.
+All: Dry run of launch day: simulate 50 concurrent registrations, 10 job posts, 20 applications.
+Estimated: 2 hours.
+Founder: Confirm Google Play approval received. If not, follow up on status. Estimated: 1 hour.
+Week 12: Public Launch (Day 78-90)
+Sprint 12: Public Launch (Day 78-90)
+Day 78 (Monday) - LAUNCH DAY
+All: LAUNCH STANDUP (7 AM). Final confirmations, role assignments for the day.
+Founder: Publish "We're Live" post on all social media channels. Share download link. Estimated: 1
+hour.
+Founder: Send launch announcement to personal network, investor prospects, advisors. Estimated: 1
+hour.
+Mobile Dev: Monitor Google Play Console: downloads, crashes, reviews. Respond to user reviews
+within 2 hours. Estimated: on-call.
+Backend: Monitor servers, API response times, error rates. Scale up if needed. Estimated: on-call.
+Operations Lead: Deploy field agents to 3 construction sites (Lekki, Ikoyi, Victoria Island) with flyers
+and registration assistance. Target: 100 worker registrations. Estimated: full day.
+G o a l:  G o  l i v e ,  a c q u i r e  f i r s t  1 0 0 0  u s e r s ,  e s t a b l i s h  m a r k e t  p r e s e n c e .  D e l i v e r a b l e :  L i v e  p r o d u c t  w i t h  a c t i v e
+u s e r s .
+
+--- PAGE 38 ---
+6. Phase 3: Beta & Launch (Day 57 to Day 90)
+38
+Day 79 (Tuesday) - Day 2 Hustle
+Operations Lead: Field agents at 3 more sites. Target: 150 more worker registrations. Estimated: full
+day.
+Founder: Direct outreach to 20 contractors/developers via phone/email. Offer first 3 jobs free.
+Estimated: 4 hours.
+Product Manager: Monitor analytics dashboard hourly. Share metrics with team every 4 hours.
+Estimated: on-call.
+All Devs: Hotfix any critical issues. Estimated: on-call.
+Day 80 (Wednesday) - Radio & Local Marketing
+Founder: Radio interview on Traffic Radio Lagos (or similar): explain BuildConnect, how workers can
+find jobs. Estimated: 2 hours (including travel).
+Operations Lead: Partner with 2 radio stations for jingle/ad: Traffic Radio, Lagos Talks. Run ad for 1
+week. Estimated: 3 hours.
+Operations Lead: Place banners at 5 major construction material markets (where workers gather).
+Estimated: 4 hours.
+Designer: Adapt marketing materials based on first 2 days feedback. Estimated: 4 hours.
+Day 81 (Thursday) - Employer Push
+Founder: Visit 5 construction companies in person. Demo app, offer free trial. Target: 3 companies
+posting jobs this week. Estimated: 6 hours.
+Founder: Attend Nigeria Build Expo (if running) or similar industry event. Network, distribute flyers.
+Estimated: 4 hours.
+Operations Lead: Follow up with all registered employers: have they posted a job? Help them post
+first job. Estimated: 4 hours.
+Day 82 (Friday) - First Week Review
+All: Week 1 launch review meeting. Metrics: downloads, registrations, jobs posted, applications,
+matches. Compare to targets. Estimated: 2 hours.
+Product Manager: Compile launch week report with metrics, screenshots, testimonials. Share with
+team and advisors. Estimated: 4 hours.
+Mobile Dev: Push first post-launch update: fix top 5 reported issues. Estimated: 4 hours.
+Backend: Optimize based on load patterns: add caching where needed, scale database if required.
+Estimated: 4 hours.
+
+--- PAGE 39 ---
+6. Phase 3: Beta & Launch (Day 57 to Day 90)
+39
+Day 83-84 (Weekend) - Launch Event
+All: LAUNCH EVENT at [venue]. Program: founder speech, product demo, beta user testimonials,
+networking, refreshments. Invite: beta users, construction industry contacts, press, potential
+investors. Estimated: full day Saturday.
+Founder: Collect contact info from all attendees for follow-up. Estimated: 2 hours.
+Operations Lead: Post event photos/videos on social media. Estimated: 3 hours.
+Day 85-87 (Week 13 Days 1-3) - Sustained Growth
+Operations Lead: Field agents continue daily site visits. Target: 200 new worker registrations this
+week. Estimated: full days.
+Founder: Follow up with press contacts who attended launch. Secure post-event coverage.
+Estimated: 2 hours.
+Product Manager: Daily metric reviews. Identify and unblock any bottlenecks in user funnel.
+Estimated: 2 hours/day.
+Backend: Continue monitoring, scaling, optimization. Estimated: 4 hours/day.
+All Devs: Plan next sprint based on user feedback and metric analysis. Estimated: 2 hours.
+Day 88-89 - Week 2 Review & Planning
+All: Week 2 post-launch review. Cumulative metrics, trend analysis. Estimated: 2 hours.
+Founder: Begin investor conversations: share traction deck with metrics. Target: 5 investor meetings
+this week. Estimated: 6 hours.
+Product Manager: Plan Month 2 feature roadmap based on user feedback. Prioritize: bulk hiring,
+worker teams, advanced filters. Estimated: 4 hours.
+Operations Lead: Plan expansion to 2 more LGAs in Lagos for Month 2. Estimated: 2 hours.
+Day 90 - 90-Day Retrospective
+All: FULL TEAM RETROSPECTIVE (half day). Review 90-day journey: what worked, what didn't, key
+learnings.
+Founder: Present 90-day metrics report to team and advisors. Estimated: 2 hours.
+Founder: Celebrate milestones hit. Acknowledge team contributions. Estimated: 1 hour.
+All: Plan next 90 days: Month 4-6 feature roadmap, expansion plans, funding strategy.
+Day 90 Success Metrics Checklist
+
+--- PAGE 40 ---
+6. Phase 3: Beta & Launch (Day 57 to Day 90)
+40
+5,000+ registered workers
+200+ active employers
+1,000+ completed job matches
+70%+ worker retention at 4 weeks
+85%+ employer satisfaction rating
+4.0+ stars on Google Play
+Stable app with <1% crash rate
+Revenue: first transaction fees collected
+
+--- PAGE 41 ---
+7. Team Roles & Responsibilities
+41
+7. Team Roles & Responsibilities
+Core Team Structure (MVP Phase)
+Role Count Key Responsibilities Week 1-12 Focus
+Founder/CEO 1 Strategy, fundraising,
+partnerships, press
+IP protection, investor meetings,
+partnerships, launch event
+CTO/Lead
+Engineer
+1 Architecture, infrastructure, code
+review, devops
+Setup, architecture, deployments,
+monitoring, scaling
+Backend
+Engineer
+2 API development, database,
+integrations
+Auth, jobs, matching, payments, chat,
+notifications
+Mobile Engineer 1 React Native app development All mobile screens, offline support, app
+store submission
+Frontend
+Engineer
+1 Web app, admin dashboard Admin panel, analytics, landing page
+UI/UX Designer 1 Design system, mockups, user
+testing
+Wireframes to hi-fi, design system,
+marketing assets
+Operations Lead 1 Worker onboarding, support, field
+ops
+Beta recruitment, field agents, user
+support, launch logistics
+Daily Standup Format (15 minutes)
+Every day at 9:00 AM. Each person answers:
+1. What did I complete yesterday?
+2. What am I working on today?
+3. What blockers do I need help with?
+Weekly Rituals
+Meeting Day Duration Attendees Purpose
+Sprint Planning Monday 1 hour All Plan week's work, assign tasks
+Daily Standup Daily 15 min All Sync, unblock
+
+--- PAGE 42 ---
+7. Team Roles & Responsibilities
+42
+Sprint Review Friday 1 hour All Demo progress, gather feedback
+Sprint Retro Monday 30 min All Process improvement
+Metrics Review Friday 30 min Founder, PM, CTO Review KPIs, adjust strategy
+
+--- PAGE 43 ---
+8. Budget Tracker
+43
+8. Budget Tracker
+Total MVP Budget: $60,000 (N90,000,000 at N1,500/$)
+Phase Breakdown
+Category Amount (USD) Timeline Status
+Pre-Build (Legal, Setup) $3,000 Day -14 to 0 Required upfront
+Phase 1: Foundation (Team + Infra) $15,000 Day 1-28 Month 1 burn
+Phase 2: Trust & Payments (Team + Infra) $15,000 Day 29-56 Month 2 burn
+Phase 3: Beta & Launch (Team + Marketing) $27,000 Day 57-90 Month 3 burn
+TOTAL $60,000
+Detailed Budget Allocation
+Item Cost (USD) Notes
+Team Salaries (3 months)
+CTO/Lead Engineer $7,500 $2,500/month
+Backend Engineer x2 $12,000 $2,000/month each
+Mobile Engineer $5,250 $1,750/month
+Frontend Engineer $4,500 $1,500/month
+UI/UX Designer $3,750 $1,250/month
+Operations Lead $3,000 $1,000/month
+Subtotal Salaries $36,000
+Infrastructure (3 months)
+AWS (compute, database, storage) $1,200 ~$400/month
+
+--- PAGE 44 ---
+8. Budget Tracker
+44
+Redis Cloud $150 ~$50/month
+Firebase (push notifications) $0 Free tier sufficient
+Subtotal Infrastructure $1,350
+Third-Party Services
+Africa's Talking (SMS/USSD) $1,500 ~10,000 SMS/month
+Paystack (payment processing) $500 Transaction fees (variable)
+Sentry (error tracking) $0 Free tier
+Datadog/CloudWatch $200 Basic monitoring
+Subtotal Services $2,200
+Legal & Compliance
+CAC registration $20 N30,000
+Trademark registration (2 classes) $93 N140,000
+Copyright registration $13 N20,000
+Lawyer fees (contracts, NDPA) $1,000 Ongoing counsel
+NDPA compliance setup $200 DPO appointment, audit
+Subtotal Legal $1,326
+Marketing & Launch
+Field agents (launch week) $1,500 5 agents x 2 weeks
+Radio advertising $1,000 1 week campaign
+Print materials (flyers, banners) $500 500 flyers, 20 banners
+Launch event $1,500 Venue, catering, logistics
+Digital marketing (social) $500 Paid social promotion
+
+--- PAGE 45 ---
+8. Budget Tracker
+45
+Subtotal Marketing $5,000
+Other
+Google Play/App Store fees $25 One-time Google, $99/year Apple
+Domain & email $100 1 year
+Tools (GitHub, Figma, Linear) $200 3 months
+Contingency $12,799 ~21% buffer for overruns
+Subtotal Other $13,124
+GRAND TOTAL $60,000
+Budget Discipline
+Track spending weekly. Any expense over $500 requires founder approval. The contingency
+fund is for genuine emergencies only, not feature creep. If under budget at Day 60, reallocate
+to marketing for launch.
+
+--- PAGE 46 ---
+9. Risk Mitigation
+46
+9. Risk Mitigation
+Risk Likelihood Impact Mitigation Owner
+Payment fraud Medium High Escrow system, ID verification before
+payout, transaction limits for new users,
+manual review for large transfers
+CTO +
+Operations
+Worker no-shows High MediumRating system, verified worker badge,
+repeat offender suspension, employer
+insurance option
+Operations
+Employer doesn't
+pay
+Medium High Escrow deposit required before job starts,
+employer rating, repeat offender ban
+CTO +
+Operations
+Low smartphone
+adoption among
+workers
+Medium High USSD fallback (*347*), SMS job alerts,
+WhatsApp integration, recruit through
+agents
+Product +
+Operations
+Poor internet
+connectivity
+High MediumOffline-first app design, SMS backups,
+lightweight API responses, image
+compression
+CTO +
+Mobile
+Competitor copies
+features
+Medium MediumTrademark registration, copyright on code,
+trade secret protection for algorithms,
+rapid iteration based on user data
+Founder +
+Lawyer
+Key developer
+leaves
+Low High Code documentation, knowledge sharing
+sessions, IP assignment in contracts,
+competitive compensation, vesting
+schedule
+Founder
+Regulatory issues
+(labor law)
+Low High Legal review of platform model,
+compliance with NDPA, clear terms of
+service disclaiming employment
+relationship
+Lawyer
+Platform outages at
+launch
+Medium High Staging environment matching production,
+load testing, auto-scaling, database
+replicas, 24/7 monitoring, incident
+response plan
+CTO
+
+--- PAGE 47 ---
+9. Risk Mitigation
+47
+Low user
+retention
+MediumHigh Daily job alerts, push notifications, referral
+rewards, worker community building, loyalty
+program
+Product +
+Operations
+Data breach Low Critical Encryption at rest and in transit, access controls,
+regular security audits, penetration testing, NDPA
+compliance, incident response plan
+CTO
+Paystack
+account
+issues
+Low High Backup payment processor (Flutterwave), maintain
+good documentation, compliance with KYC
+requirements
+Founder +
+CTO
+Escrow: Your #1 Trust Feature
+The escrow system is BuildConnect's key differentiator. Employers must deposit payment
+before work begins. Workers see "Payment Secured" before starting. This single feature
+eliminates the #1 pain point for both sides and is your strongest competitive moat. Protect this
+system with rigorous testing and monitoring.
+
+--- PAGE 48 ---
+10. Key Contacts & Resources
+48
+10. Key Contacts & Resources
+Service Providers
+Service Provider Purpose Setup
+Deadline
+Company
+Registration
+CAC (Corporate Affairs Commission) Legal entity Day -14
+Trademark Trademarks, Patents & Designs Registry Brand protection Day -12
+Copyright Nigerian Copyright Commission Code/design
+protection
+Day -10
+Data Protection Nigeria Data Protection Commission
+(NDPC)
+NDPA compliance Month 2
+Payments Paystack Payment processing Day -11
+Backup Payments Flutterwave Payment redundancy Month 2
+SMS/USSD Africa's Talking OTP and alerts Day -7
+Hosting AWS South Africa Cloud infrastructure Day -7
+Push Notifications Firebase Mobile push Day -7
+Error Tracking Sentry Crash reporting Day -6
+Monitoring AWS CloudWatch / Datadog Server monitoring Day -4
+App Distribution Google Play Console Android distribution Day 71
+Recommended Reading
+Copyright Act 2022 (Nigeria) - understand software copyright protection
+Nigeria Data Protection Act 2023 - compliance requirements
+NIPPS 2025/2026 - National Intellectual Property Policy and Strategy
+Paystack API Documentation - payment integration guides
+React Native Documentation - mobile development
+PostgreSQL + PostGIS Documentation - geolocation queries
+
+--- PAGE 49 ---
+10. Key Contacts & Resources
+49
+Emergency Contacts Template
+Fill in and distribute to all team members:
+Role Name Phone Email
+Founder/CEO
+CTO
+Legal Counsel
+AWS Support N/A N/A aws.amazon.com/support
+Paystack Support N/A N/A support@paystack.com
+Africa's Talking N/A N/A support@africastalking.com
+The Zuennokk Vision
+Zuennokk is bigger than BuildConnect. While BuildConnect solves construction labor fragmentation
+in Nigeria, Zuennokk will expand into:
+Infrastructure Tech — Digital tools for construction project management, materials marketplace,
+equipment sharing
+Media — Content platforms that amplify African innovation stories and tech education
+Education — Skills training, certification programs, and vocational tech education for Africa's
+informal workforce
+AI Innovation — Artificial Intelligence solutions tailored for African markets: matching algorithms,
+predictive analytics for labor demand, voice/SMS interfaces for low-literacy users
+BuildConnect is the proof of concept. It validates the model, builds the team, and establishes the
+brand. Future Zuennokk products will leverage the same infrastructure: verified identity, escrow
+payments, ratings infrastructure, and field operations.
+Confidentiality Notice
+This document contains confidential and proprietary information belonging to Zuennokk
+Technologies Ltd. BuildConnect Nigeria is a product of Zuennokk. Unauthorized distribution,
+copying, or disclosure is strictly prohibited. All team members must have signed an NDA
+before receiving this document.
+
+--- PAGE 50 ---
+10. Key Contacts & Resources
+50
+ZUENNOKK TECHNOLOGIES LTD
+BuildConnect Nigeria
+C o n n e c t.  B u i l d .  E a r n .
+V e r s i o n  1 .0  |  J u n e  2 0 2 6  |  C o n f i d e n t i a l
+
